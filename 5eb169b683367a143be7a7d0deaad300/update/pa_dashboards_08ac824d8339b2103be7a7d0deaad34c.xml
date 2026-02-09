@@ -1,0 +1,57 @@
+<?xml version="1.0" encoding="UTF-8"?><record_update sys_domain="global" table="pa_dashboards">
+    <pa_dashboards action="INSERT_OR_UPDATE">
+        <active>true</active>
+        <breakdown_source/>
+        <color/>
+        <disable_multiple_element>false</disable_multiple_element>
+        <experience_dashboard/>
+        <group/>
+        <groups/>
+        <is_breakdown>false</is_breakdown>
+        <managed_breakdown/>
+        <managed_publisher/>
+        <name>SDM QBR Dashboard </name>
+        <no_bulk_migration>false</no_bulk_migration>
+        <no_tabs>false</no_tabs>
+        <notification_link_label/>
+        <notification_link_url/>
+        <notification_text/>
+        <order/>
+        <owner display_value="Akash Basina">cde2a84683c7ae903be7a7d0deaad3ab</owner>
+        <restrict_to_roles/>
+        <role_override>true</role_override>
+        <roles/>
+        <should_migrate_permissions>false</should_migrate_permissions>
+        <sys_class_name>pa_dashboards</sys_class_name>
+        <sys_created_by>Basina.Akash@ust.com</sys_created_by>
+        <sys_created_on>2025-12-12 05:39:46</sys_created_on>
+        <sys_domain>global</sys_domain>
+        <sys_domain_path>/</sys_domain_path>
+        <sys_id>08ac824d8339b2103be7a7d0deaad34c</sys_id>
+        <sys_mod_count>5</sys_mod_count>
+        <sys_name>SDM QBR Dashboard </sys_name>
+        <sys_overrides/>
+        <sys_package display_value="Global" source="global">global</sys_package>
+        <sys_policy/>
+        <sys_scope display_value="SDM QBR Dashboard">5eb169b683367a143be7a7d0deaad300</sys_scope>
+        <sys_update_name>pa_dashboards_08ac824d8339b2103be7a7d0deaad34c</sys_update_name>
+        <sys_updated_by>Brahmandlapally.Varun@ust.com</sys_updated_by>
+        <sys_updated_on>2026-02-05 06:19:44</sys_updated_on>
+        <users/>
+        <visible_to>2</visible_to>
+    </pa_dashboards>
+    <sys_claim action="INSERT_OR_UPDATE">
+        <claim_owner_scope display_value="SDM QBR Dashboard">5eb169b683367a143be7a7d0deaad300</claim_owner_scope>
+        <claim_timestamp>19c2c74e4da0000001</claim_timestamp>
+        <metadata_update_name>pa_dashboards_08ac824d8339b2103be7a7d0deaad34c</metadata_update_name>
+        <previous_claim_app_version>1.0.0</previous_claim_app_version>
+        <previous_claim_name>SDM QBR Dashboard</previous_claim_name>
+        <previous_claim_scope>5eb169b683367a143be7a7d0deaad300</previous_claim_scope>
+        <sys_created_by>Brahmandlapally.Varun@ust.com</sys_created_by>
+        <sys_created_on>2026-02-05 06:19:44</sys_created_on>
+        <sys_id>7f4565b283767a143be7a7d0deaad3fa</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_updated_by>Brahmandlapally.Varun@ust.com</sys_updated_by>
+        <sys_updated_on>2026-02-05 06:19:44</sys_updated_on>
+    </sys_claim>
+</record_update>

@@ -1,0 +1,33 @@
+<?xml version="1.0" encoding="UTF-8"?><record_update table="sys_report_users_groups">
+    <sys_report_users_groups action="INSERT_OR_UPDATE">
+        <group_id/>
+        <report_id display_value="Closed Tickets within SLA">5da1f286833dfa103be7a7d0deaad33e</report_id>
+        <sys_class_name>sys_report_users_groups</sys_class_name>
+        <sys_created_by>Brahmandlapally.Varun@ust.com</sys_created_by>
+        <sys_created_on>2026-01-02 05:05:17</sys_created_on>
+        <sys_id>713e82372b46f6d0d16df709f291bfde</sys_id>
+        <sys_mod_count>1</sys_mod_count>
+        <sys_name>5da1f286833dfa103be7a7d0deaad33e</sys_name>
+        <sys_package display_value="Global" source="global">global</sys_package>
+        <sys_policy/>
+        <sys_scope display_value="SDM QBR Dashboard">5eb169b683367a143be7a7d0deaad300</sys_scope>
+        <sys_update_name>sys_report_users_groups_713e82372b46f6d0d16df709f291bfde</sys_update_name>
+        <sys_updated_by>Brahmandlapally.Varun@ust.com</sys_updated_by>
+        <sys_updated_on>2026-02-05 06:16:49</sys_updated_on>
+        <user_id display_value="Varun Brahmandlapally">4f96cbd7ebb5a6904d66f624dad0cdf0</user_id>
+    </sys_report_users_groups>
+    <sys_claim action="INSERT_OR_UPDATE">
+        <claim_owner_scope display_value="SDM QBR Dashboard">5eb169b683367a143be7a7d0deaad300</claim_owner_scope>
+        <claim_timestamp>19c2c723b340000001</claim_timestamp>
+        <metadata_update_name>sys_report_users_groups_713e82372b46f6d0d16df709f291bfde</metadata_update_name>
+        <previous_claim_app_version>1.0.0</previous_claim_app_version>
+        <previous_claim_name>SDM QBR Dashboard</previous_claim_name>
+        <previous_claim_scope>5eb169b683367a143be7a7d0deaad300</previous_claim_scope>
+        <sys_created_by>Brahmandlapally.Varun@ust.com</sys_created_by>
+        <sys_created_on>2026-02-05 06:16:49</sys_created_on>
+        <sys_id>95a4adfe83367a143be7a7d0deaad353</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_updated_by>Brahmandlapally.Varun@ust.com</sys_updated_by>
+        <sys_updated_on>2026-02-05 06:16:49</sys_updated_on>
+    </sys_claim>
+</record_update>

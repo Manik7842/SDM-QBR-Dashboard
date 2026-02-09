@@ -1,0 +1,1696 @@
+<?xml version="1.0" encoding="UTF-8"?><record_update node_type="sys_portal_page" unload_date="2026-02-09 05:07:56">
+    <sys_portal_page action="INSERT_OR_UPDATE">
+        <layout/>
+        <order/>
+        <read_roles>snc_internal</read_roles>
+        <roles/>
+        <selectable>false</selectable>
+        <sys_class_name>sys_portal_page</sys_class_name>
+        <sys_created_by>Basina.Akash@ust.com</sys_created_by>
+        <sys_created_on>2025-12-18 09:28:37</sys_created_on>
+        <sys_domain>global</sys_domain>
+        <sys_domain_path>/</sys_domain_path>
+        <sys_id>45aa354f2bb57250d16df709f291bf1f</sys_id>
+        <sys_mod_count>2</sys_mod_count>
+        <sys_name>Engagement Metrics - Backlog and Aging</sys_name>
+        <sys_overrides/>
+        <sys_package display_value="Global" source="global">global</sys_package>
+        <sys_policy/>
+        <sys_scope display_value="SDM QBR Dashboard">5eb169b683367a143be7a7d0deaad300</sys_scope>
+        <sys_update_name>sys_portal_page_45aa354f2bb57250d16df709f291bf1f</sys_update_name>
+        <sys_updated_by>Brahmandlapally.Varun@ust.com</sys_updated_by>
+        <sys_updated_on>2026-02-05 06:17:55</sys_updated_on>
+        <title>Engagement Metrics - Backlog and Aging</title>
+        <user/>
+        <view>new_tab_4_3</view>
+        <related_items_node>
+            <sys_portal action="INSERT_OR_UPDATE">
+                <dropzone/>
+                <offset/>
+                <page display_value="Engagement Metrics - Backlog and Aging">45aa354f2bb57250d16df709f291bf1f</page>
+                <summary>Total Ticket</summary>
+                <sys_created_by>Basina.Akash@ust.com</sys_created_by>
+                <sys_created_on>2025-12-18 09:32:19</sys_created_on>
+                <sys_id>177b7d072bf57250d16df709f291bf67</sys_id>
+                <sys_mod_count>1</sys_mod_count>
+                <sys_updated_by>Basina.Akash@ust.com</sys_updated_by>
+                <sys_updated_on>2025-12-18 09:32:19</sys_updated_on>
+                <related_items_node>
+                    <sys_portal_preferences action="INSERT_OR_UPDATE">
+                        <name>report_type</name>
+                        <portal_section display_value="Created 2025-12-18 15:02:19">177b7d072bf57250d16df709f291bf67</portal_section>
+                        <sys_created_by>Basina.Akash@ust.com</sys_created_by>
+                        <sys_created_on>2025-12-18 09:32:19</sys_created_on>
+                        <sys_id>177b7d072bf57250d16df709f291bf69</sys_id>
+                        <sys_mod_count>0</sys_mod_count>
+                        <sys_updated_by>Basina.Akash@ust.com</sys_updated_by>
+                        <sys_updated_on>2025-12-18 09:32:19</sys_updated_on>
+                        <value>single_score</value>
+                    </sys_portal_preferences>
+                    <sys_portal_preferences action="INSERT_OR_UPDATE">
+                        <name>help_text_window</name>
+                        <portal_section display_value="Created 2025-12-18 15:02:19">177b7d072bf57250d16df709f291bf67</portal_section>
+                        <sys_created_by>Basina.Akash@ust.com</sys_created_by>
+                        <sys_created_on>2025-12-18 09:32:19</sys_created_on>
+                        <sys_id>1b7b7d072bf57250d16df709f291bf68</sys_id>
+                        <sys_mod_count>0</sys_mod_count>
+                        <sys_updated_by>Basina.Akash@ust.com</sys_updated_by>
+                        <sys_updated_on>2025-12-18 09:32:19</sys_updated_on>
+                        <value>report_widget_description</value>
+                    </sys_portal_preferences>
+                    <sys_portal_preferences action="INSERT_OR_UPDATE">
+                        <name>can_subscribe</name>
+                        <portal_section display_value="Created 2025-12-18 15:02:19">177b7d072bf57250d16df709f291bf67</portal_section>
+                        <sys_created_by>Basina.Akash@ust.com</sys_created_by>
+                        <sys_created_on>2025-12-18 09:32:19</sys_created_on>
+                        <sys_id>537b7d072bf57250d16df709f291bf69</sys_id>
+                        <sys_mod_count>0</sys_mod_count>
+                        <sys_updated_by>Basina.Akash@ust.com</sys_updated_by>
+                        <sys_updated_on>2025-12-18 09:32:19</sys_updated_on>
+                        <value>true</value>
+                    </sys_portal_preferences>
+                    <sys_portal_preferences action="INSERT_OR_UPDATE">
+                        <name>renderer</name>
+                        <portal_section display_value="Created 2025-12-18 15:02:19">177b7d072bf57250d16df709f291bf67</portal_section>
+                        <sys_created_by>Basina.Akash@ust.com</sys_created_by>
+                        <sys_created_on>2025-12-18 09:32:19</sys_created_on>
+                        <sys_id>577b7d072bf57250d16df709f291bf68</sys_id>
+                        <sys_mod_count>0</sys_mod_count>
+                        <sys_updated_by>Basina.Akash@ust.com</sys_updated_by>
+                        <sys_updated_on>2025-12-18 09:32:19</sys_updated_on>
+                        <value>com.glide.ui.portal.RenderReport</value>
+                    </sys_portal_preferences>
+                    <sys_portal_preferences action="INSERT_OR_UPDATE">
+                        <name>sys_id</name>
+                        <portal_section display_value="Created 2025-12-18 15:02:19">177b7d072bf57250d16df709f291bf67</portal_section>
+                        <sys_created_by>Basina.Akash@ust.com</sys_created_by>
+                        <sys_created_on>2025-12-18 09:32:19</sys_created_on>
+                        <sys_id>9b7b7d072bf57250d16df709f291bf67</sys_id>
+                        <sys_mod_count>0</sys_mod_count>
+                        <sys_updated_by>Basina.Akash@ust.com</sys_updated_by>
+                        <sys_updated_on>2025-12-18 09:32:19</sys_updated_on>
+                        <value>067d4acd8339b2103be7a7d0deaad324</value>
+                    </sys_portal_preferences>
+                    <sys_portal_preferences action="INSERT_OR_UPDATE">
+                        <name>can_real_time</name>
+                        <portal_section display_value="Created 2025-12-18 15:02:19">177b7d072bf57250d16df709f291bf67</portal_section>
+                        <sys_created_by>Basina.Akash@ust.com</sys_created_by>
+                        <sys_created_on>2025-12-18 09:32:19</sys_created_on>
+                        <sys_id>9f7b7d072bf57250d16df709f291bf68</sys_id>
+                        <sys_mod_count>0</sys_mod_count>
+                        <sys_updated_by>Basina.Akash@ust.com</sys_updated_by>
+                        <sys_updated_on>2025-12-18 09:32:19</sys_updated_on>
+                        <value>true</value>
+                    </sys_portal_preferences>
+                    <sys_portal_preferences action="INSERT_OR_UPDATE">
+                        <name>show_border</name>
+                        <portal_section display_value="Created 2025-12-18 15:02:19">177b7d072bf57250d16df709f291bf67</portal_section>
+                        <sys_created_by>Basina.Akash@ust.com</sys_created_by>
+                        <sys_created_on>2025-12-18 09:33:51</sys_created_on>
+                        <sys_id>a1dbb1472bf57250d16df709f291bfa2</sys_id>
+                        <sys_mod_count>0</sys_mod_count>
+                        <sys_updated_by>Basina.Akash@ust.com</sys_updated_by>
+                        <sys_updated_on>2025-12-18 09:33:51</sys_updated_on>
+                        <value>true</value>
+                    </sys_portal_preferences>
+                    <sys_portal_preferences action="INSERT_OR_UPDATE">
+                        <name>show_title</name>
+                        <portal_section display_value="Created 2025-12-18 15:02:19">177b7d072bf57250d16df709f291bf67</portal_section>
+                        <sys_created_by>Basina.Akash@ust.com</sys_created_by>
+                        <sys_created_on>2025-12-18 09:33:51</sys_created_on>
+                        <sys_id>a5dbb1472bf57250d16df709f291bfa1</sys_id>
+                        <sys_mod_count>0</sys_mod_count>
+                        <sys_updated_by>Basina.Akash@ust.com</sys_updated_by>
+                        <sys_updated_on>2025-12-18 09:33:51</sys_updated_on>
+                        <value>true</value>
+                    </sys_portal_preferences>
+                    <sys_portal_preferences action="INSERT_OR_UPDATE">
+                        <name>publisher_widget</name>
+                        <portal_section display_value="Created 2025-12-18 15:02:19">177b7d072bf57250d16df709f291bf67</portal_section>
+                        <sys_created_by>Basina.Akash@ust.com</sys_created_by>
+                        <sys_created_on>2025-12-18 09:33:51</sys_created_on>
+                        <sys_id>a5dbb1472bf57250d16df709f291bfa2</sys_id>
+                        <sys_mod_count>0</sys_mod_count>
+                        <sys_updated_by>Basina.Akash@ust.com</sys_updated_by>
+                        <sys_updated_on>2025-12-18 09:33:51</sys_updated_on>
+                        <value>false</value>
+                    </sys_portal_preferences>
+                    <sys_portal_preferences action="INSERT_OR_UPDATE">
+                        <name>show_header</name>
+                        <portal_section display_value="Created 2025-12-18 15:02:19">177b7d072bf57250d16df709f291bf67</portal_section>
+                        <sys_created_by>Basina.Akash@ust.com</sys_created_by>
+                        <sys_created_on>2025-12-18 09:33:51</sys_created_on>
+                        <sys_id>a9dbb1472bf57250d16df709f291bfa1</sys_id>
+                        <sys_mod_count>0</sys_mod_count>
+                        <sys_updated_by>Basina.Akash@ust.com</sys_updated_by>
+                        <sys_updated_on>2025-12-18 09:33:51</sys_updated_on>
+                        <value>true</value>
+                    </sys_portal_preferences>
+                    <sys_portal_preferences action="INSERT_OR_UPDATE">
+                        <name>subscriber_widget</name>
+                        <portal_section display_value="Created 2025-12-18 15:02:19">177b7d072bf57250d16df709f291bf67</portal_section>
+                        <sys_created_by>Basina.Akash@ust.com</sys_created_by>
+                        <sys_created_on>2025-12-18 09:33:51</sys_created_on>
+                        <sys_id>a9dbb1472bf57250d16df709f291bfa2</sys_id>
+                        <sys_mod_count>0</sys_mod_count>
+                        <sys_updated_by>Basina.Akash@ust.com</sys_updated_by>
+                        <sys_updated_on>2025-12-18 09:33:51</sys_updated_on>
+                        <value>false</value>
+                    </sys_portal_preferences>
+                    <sys_portal_preferences action="INSERT_OR_UPDATE">
+                        <name>title_align</name>
+                        <portal_section display_value="Created 2025-12-18 15:02:19">177b7d072bf57250d16df709f291bf67</portal_section>
+                        <sys_created_by>Basina.Akash@ust.com</sys_created_by>
+                        <sys_created_on>2025-12-18 09:33:51</sys_created_on>
+                        <sys_id>addbb1472bf57250d16df709f291bfa1</sys_id>
+                        <sys_mod_count>0</sys_mod_count>
+                        <sys_updated_by>Basina.Akash@ust.com</sys_updated_by>
+                        <sys_updated_on>2025-12-18 09:33:51</sys_updated_on>
+                        <value>center</value>
+                    </sys_portal_preferences>
+                    <sys_portal_preferences action="INSERT_OR_UPDATE">
+                        <name>filter_indicator</name>
+                        <portal_section display_value="Created 2025-12-18 15:02:19">177b7d072bf57250d16df709f291bf67</portal_section>
+                        <sys_created_by>Basina.Akash@ust.com</sys_created_by>
+                        <sys_created_on>2025-12-18 09:33:51</sys_created_on>
+                        <sys_id>addbb1472bf57250d16df709f291bfa2</sys_id>
+                        <sys_mod_count>0</sys_mod_count>
+                        <sys_updated_by>Basina.Akash@ust.com</sys_updated_by>
+                        <sys_updated_on>2025-12-18 09:33:51</sys_updated_on>
+                        <value>false</value>
+                    </sys_portal_preferences>
+                    <sys_portal_preferences action="INSERT_OR_UPDATE">
+                        <name>title</name>
+                        <portal_section display_value="Created 2025-12-18 15:02:19">177b7d072bf57250d16df709f291bf67</portal_section>
+                        <sys_created_by>Basina.Akash@ust.com</sys_created_by>
+                        <sys_created_on>2025-12-18 09:32:19</sys_created_on>
+                        <sys_id>d77b7d072bf57250d16df709f291bf69</sys_id>
+                        <sys_mod_count>0</sys_mod_count>
+                        <sys_updated_by>Basina.Akash@ust.com</sys_updated_by>
+                        <sys_updated_on>2025-12-18 09:32:19</sys_updated_on>
+                        <value>Total Ticket</value>
+                    </sys_portal_preferences>
+                    <sys_portal_preferences action="INSERT_OR_UPDATE">
+                        <name>is_realtime_supported</name>
+                        <portal_section display_value="Created 2025-12-18 15:02:19">177b7d072bf57250d16df709f291bf67</portal_section>
+                        <sys_created_by>Basina.Akash@ust.com</sys_created_by>
+                        <sys_created_on>2025-12-18 09:32:19</sys_created_on>
+                        <sys_id>db7b7d072bf57250d16df709f291bf68</sys_id>
+                        <sys_mod_count>0</sys_mod_count>
+                        <sys_updated_by>Basina.Akash@ust.com</sys_updated_by>
+                        <sys_updated_on>2025-12-18 09:32:19</sys_updated_on>
+                        <value>true</value>
+                    </sys_portal_preferences>
+                    <sys_portal_preferences action="INSERT_OR_UPDATE">
+                        <name>title_color</name>
+                        <portal_section display_value="Created 2025-12-18 15:02:19">177b7d072bf57250d16df709f291bf67</portal_section>
+                        <sys_created_by>Basina.Akash@ust.com</sys_created_by>
+                        <sys_created_on>2025-12-18 09:33:51</sys_created_on>
+                        <sys_id>e1dbb9472bf57250d16df709f291bf2b</sys_id>
+                        <sys_mod_count>0</sys_mod_count>
+                        <sys_updated_by>Basina.Akash@ust.com</sys_updated_by>
+                        <sys_updated_on>2025-12-18 09:33:51</sys_updated_on>
+                        <value>#e2e2e2</value>
+                    </sys_portal_preferences>
+                    <sys_portal_preferences action="INSERT_OR_UPDATE">
+                        <name>header_color</name>
+                        <portal_section display_value="Created 2025-12-18 15:02:19">177b7d072bf57250d16df709f291bf67</portal_section>
+                        <sys_created_by>Basina.Akash@ust.com</sys_created_by>
+                        <sys_created_on>2025-12-18 09:33:51</sys_created_on>
+                        <sys_id>e5dbb9472bf57250d16df709f291bf2b</sys_id>
+                        <sys_mod_count>0</sys_mod_count>
+                        <sys_updated_by>Basina.Akash@ust.com</sys_updated_by>
+                        <sys_updated_on>2025-12-18 09:33:51</sys_updated_on>
+                        <value>#183673</value>
+                    </sys_portal_preferences>
+                    <sys_portal_preferences action="INSERT_OR_UPDATE">
+                        <name>real_time</name>
+                        <portal_section display_value="Created 2025-12-18 15:02:19">177b7d072bf57250d16df709f291bf67</portal_section>
+                        <sys_created_by>Basina.Akash@ust.com</sys_created_by>
+                        <sys_created_on>2025-12-18 09:33:51</sys_created_on>
+                        <sys_id>eddbb9472bf57250d16df709f291bf2a</sys_id>
+                        <sys_mod_count>0</sys_mod_count>
+                        <sys_updated_by>Basina.Akash@ust.com</sys_updated_by>
+                        <sys_updated_on>2025-12-18 09:33:51</sys_updated_on>
+                        <value>false</value>
+                    </sys_portal_preferences>
+                </related_items_node>
+            </sys_portal>
+            <sys_portal action="INSERT_OR_UPDATE">
+                <dropzone/>
+                <offset/>
+                <page display_value="Engagement Metrics - Backlog and Aging">45aa354f2bb57250d16df709f291bf1f</page>
+                <summary>Aging categorization by priority &amp; State</summary>
+                <sys_created_by>Brahmandlapally.Varun@ust.com</sys_created_by>
+                <sys_created_on>2026-01-04 12:38:36</sys_created_on>
+                <sys_id>2129ce6883d2b6143be7a7d0deaad355</sys_id>
+                <sys_mod_count>1</sys_mod_count>
+                <sys_updated_by>Brahmandlapally.Varun@ust.com</sys_updated_by>
+                <sys_updated_on>2026-01-04 12:38:36</sys_updated_on>
+                <related_items_node>
+                    <sys_portal_preferences action="INSERT_OR_UPDATE">
+                        <name>report_type</name>
+                        <portal_section display_value="Created 2026-01-04 18:08:36">2129ce6883d2b6143be7a7d0deaad355</portal_section>
+                        <sys_created_by>Brahmandlapally.Varun@ust.com</sys_created_by>
+                        <sys_created_on>2026-01-04 12:38:36</sys_created_on>
+                        <sys_id>2129ce6883d2b6143be7a7d0deaad356</sys_id>
+                        <sys_mod_count>0</sys_mod_count>
+                        <sys_updated_by>Brahmandlapally.Varun@ust.com</sys_updated_by>
+                        <sys_updated_on>2026-01-04 12:38:36</sys_updated_on>
+                        <value>line_bar</value>
+                    </sys_portal_preferences>
+                    <sys_portal_preferences action="INSERT_OR_UPDATE">
+                        <name>can_subscribe</name>
+                        <portal_section display_value="Created 2026-01-04 18:08:36">2129ce6883d2b6143be7a7d0deaad355</portal_section>
+                        <sys_created_by>Brahmandlapally.Varun@ust.com</sys_created_by>
+                        <sys_created_on>2026-01-04 12:38:36</sys_created_on>
+                        <sys_id>6d29ce6883d2b6143be7a7d0deaad355</sys_id>
+                        <sys_mod_count>0</sys_mod_count>
+                        <sys_updated_by>Brahmandlapally.Varun@ust.com</sys_updated_by>
+                        <sys_updated_on>2026-01-04 12:38:36</sys_updated_on>
+                        <value>true</value>
+                    </sys_portal_preferences>
+                    <sys_portal_preferences action="INSERT_OR_UPDATE">
+                        <name>sys_id</name>
+                        <portal_section display_value="Created 2026-01-04 18:08:36">2129ce6883d2b6143be7a7d0deaad355</portal_section>
+                        <sys_created_by>Brahmandlapally.Varun@ust.com</sys_created_by>
+                        <sys_created_on>2026-01-04 12:38:36</sys_created_on>
+                        <sys_id>a129ce6883d2b6143be7a7d0deaad355</sys_id>
+                        <sys_mod_count>0</sys_mod_count>
+                        <sys_updated_by>Brahmandlapally.Varun@ust.com</sys_updated_by>
+                        <sys_updated_on>2026-01-04 12:38:36</sys_updated_on>
+                        <value>41e5022483d2b6143be7a7d0deaad3cd</value>
+                    </sys_portal_preferences>
+                    <sys_portal_preferences action="INSERT_OR_UPDATE">
+                        <name>help_text_window</name>
+                        <portal_section display_value="Created 2026-01-04 18:08:36">2129ce6883d2b6143be7a7d0deaad355</portal_section>
+                        <sys_created_by>Brahmandlapally.Varun@ust.com</sys_created_by>
+                        <sys_created_on>2026-01-04 12:38:36</sys_created_on>
+                        <sys_id>a929ce6883d2b6143be7a7d0deaad355</sys_id>
+                        <sys_mod_count>0</sys_mod_count>
+                        <sys_updated_by>Brahmandlapally.Varun@ust.com</sys_updated_by>
+                        <sys_updated_on>2026-01-04 12:38:36</sys_updated_on>
+                        <value>report_widget_description</value>
+                    </sys_portal_preferences>
+                    <sys_portal_preferences action="INSERT_OR_UPDATE">
+                        <name>title</name>
+                        <portal_section display_value="Created 2026-01-04 18:08:36">2129ce6883d2b6143be7a7d0deaad355</portal_section>
+                        <sys_created_by>Brahmandlapally.Varun@ust.com</sys_created_by>
+                        <sys_created_on>2026-01-04 12:38:36</sys_created_on>
+                        <sys_id>e129ce6883d2b6143be7a7d0deaad356</sys_id>
+                        <sys_mod_count>0</sys_mod_count>
+                        <sys_updated_by>Brahmandlapally.Varun@ust.com</sys_updated_by>
+                        <sys_updated_on>2026-01-04 12:38:36</sys_updated_on>
+                        <value>Aging categorization by priority &amp; State</value>
+                    </sys_portal_preferences>
+                    <sys_portal_preferences action="INSERT_OR_UPDATE">
+                        <name>renderer</name>
+                        <portal_section display_value="Created 2026-01-04 18:08:36">2129ce6883d2b6143be7a7d0deaad355</portal_section>
+                        <sys_created_by>Brahmandlapally.Varun@ust.com</sys_created_by>
+                        <sys_created_on>2026-01-04 12:38:36</sys_created_on>
+                        <sys_id>e529ce6883d2b6143be7a7d0deaad355</sys_id>
+                        <sys_mod_count>0</sys_mod_count>
+                        <sys_updated_by>Brahmandlapally.Varun@ust.com</sys_updated_by>
+                        <sys_updated_on>2026-01-04 12:38:36</sys_updated_on>
+                        <value>com.glide.ui.portal.RenderReport</value>
+                    </sys_portal_preferences>
+                </related_items_node>
+            </sys_portal>
+            <sys_portal action="INSERT_OR_UPDATE">
+                <dropzone/>
+                <offset/>
+                <page display_value="Engagement Metrics - Backlog and Aging">45aa354f2bb57250d16df709f291bf1f</page>
+                <summary>Ticket Aging Trend</summary>
+                <sys_created_by>Basina.Akash@ust.com</sys_created_by>
+                <sys_created_on>2025-12-19 08:52:57</sys_created_on>
+                <sys_id>501c3a132bfdf250d16df709f291bf3a</sys_id>
+                <sys_mod_count>2</sys_mod_count>
+                <sys_updated_by>Basina.Akash@ust.com</sys_updated_by>
+                <sys_updated_on>2025-12-19 09:01:03</sys_updated_on>
+                <related_items_node>
+                    <sys_portal_preferences action="INSERT_OR_UPDATE">
+                        <name>can_subscribe</name>
+                        <portal_section display_value="Created 2025-12-19 14:22:57">501c3a132bfdf250d16df709f291bf3a</portal_section>
+                        <sys_created_by>Basina.Akash@ust.com</sys_created_by>
+                        <sys_created_on>2025-12-19 08:52:57</sys_created_on>
+                        <sys_id>141c3a132bfdf250d16df709f291bf3b</sys_id>
+                        <sys_mod_count>0</sys_mod_count>
+                        <sys_updated_by>Basina.Akash@ust.com</sys_updated_by>
+                        <sys_updated_on>2025-12-19 08:52:57</sys_updated_on>
+                        <value>true</value>
+                    </sys_portal_preferences>
+                    <sys_portal_preferences action="INSERT_OR_UPDATE">
+                        <name>show_title</name>
+                        <portal_section display_value="Created 2025-12-19 14:22:57">501c3a132bfdf250d16df709f291bf3a</portal_section>
+                        <sys_created_by>Basina.Akash@ust.com</sys_created_by>
+                        <sys_created_on>2025-12-19 09:01:44</sys_created_on>
+                        <sys_id>491eb6572bfdf250d16df709f291bfd1</sys_id>
+                        <sys_mod_count>0</sys_mod_count>
+                        <sys_updated_by>Basina.Akash@ust.com</sys_updated_by>
+                        <sys_updated_on>2025-12-19 09:01:44</sys_updated_on>
+                        <value>true</value>
+                    </sys_portal_preferences>
+                    <sys_portal_preferences action="INSERT_OR_UPDATE">
+                        <name>help_text_window</name>
+                        <portal_section display_value="Created 2025-12-19 14:22:57">501c3a132bfdf250d16df709f291bf3a</portal_section>
+                        <sys_created_by>Basina.Akash@ust.com</sys_created_by>
+                        <sys_created_on>2025-12-19 08:52:57</sys_created_on>
+                        <sys_id>501c3a132bfdf250d16df709f291bf3b</sys_id>
+                        <sys_mod_count>0</sys_mod_count>
+                        <sys_updated_by>Basina.Akash@ust.com</sys_updated_by>
+                        <sys_updated_on>2025-12-19 08:52:57</sys_updated_on>
+                        <value>report_widget_description</value>
+                    </sys_portal_preferences>
+                    <sys_portal_preferences action="INSERT_OR_UPDATE">
+                        <name>show_header</name>
+                        <portal_section display_value="Created 2025-12-19 14:22:57">501c3a132bfdf250d16df709f291bf3a</portal_section>
+                        <sys_created_by>Basina.Akash@ust.com</sys_created_by>
+                        <sys_created_on>2025-12-19 09:01:44</sys_created_on>
+                        <sys_id>811eb6572bfdf250d16df709f291bfd2</sys_id>
+                        <sys_mod_count>0</sys_mod_count>
+                        <sys_updated_by>Basina.Akash@ust.com</sys_updated_by>
+                        <sys_updated_on>2025-12-19 09:01:44</sys_updated_on>
+                        <value>true</value>
+                    </sys_portal_preferences>
+                    <sys_portal_preferences action="INSERT_OR_UPDATE">
+                        <name>subscriber_widget</name>
+                        <portal_section display_value="Created 2025-12-19 14:22:57">501c3a132bfdf250d16df709f291bf3a</portal_section>
+                        <sys_created_by>Basina.Akash@ust.com</sys_created_by>
+                        <sys_created_on>2025-12-19 09:01:44</sys_created_on>
+                        <sys_id>811eb6572bfdf250d16df709f291bfd3</sys_id>
+                        <sys_mod_count>0</sys_mod_count>
+                        <sys_updated_by>Basina.Akash@ust.com</sys_updated_by>
+                        <sys_updated_on>2025-12-19 09:01:44</sys_updated_on>
+                        <value>false</value>
+                    </sys_portal_preferences>
+                    <sys_portal_preferences action="INSERT_OR_UPDATE">
+                        <name>header_color</name>
+                        <portal_section display_value="Created 2025-12-19 14:22:57">501c3a132bfdf250d16df709f291bf3a</portal_section>
+                        <sys_created_by>Basina.Akash@ust.com</sys_created_by>
+                        <sys_created_on>2025-12-19 09:01:44</sys_created_on>
+                        <sys_id>811eb6572bfdf250d16df709f291bfd4</sys_id>
+                        <sys_mod_count>0</sys_mod_count>
+                        <sys_updated_by>Basina.Akash@ust.com</sys_updated_by>
+                        <sys_updated_on>2025-12-19 09:01:44</sys_updated_on>
+                        <value>#183673</value>
+                    </sys_portal_preferences>
+                    <sys_portal_preferences action="INSERT_OR_UPDATE">
+                        <name>title_align</name>
+                        <portal_section display_value="Created 2025-12-19 14:22:57">501c3a132bfdf250d16df709f291bf3a</portal_section>
+                        <sys_created_by>Basina.Akash@ust.com</sys_created_by>
+                        <sys_created_on>2025-12-19 09:01:44</sys_created_on>
+                        <sys_id>851eb6572bfdf250d16df709f291bfd2</sys_id>
+                        <sys_mod_count>0</sys_mod_count>
+                        <sys_updated_by>Basina.Akash@ust.com</sys_updated_by>
+                        <sys_updated_on>2025-12-19 09:01:44</sys_updated_on>
+                        <value>center</value>
+                    </sys_portal_preferences>
+                    <sys_portal_preferences action="INSERT_OR_UPDATE">
+                        <name>filter_indicator</name>
+                        <portal_section display_value="Created 2025-12-19 14:22:57">501c3a132bfdf250d16df709f291bf3a</portal_section>
+                        <sys_created_by>Basina.Akash@ust.com</sys_created_by>
+                        <sys_created_on>2025-12-19 09:01:44</sys_created_on>
+                        <sys_id>851eb6572bfdf250d16df709f291bfd3</sys_id>
+                        <sys_mod_count>0</sys_mod_count>
+                        <sys_updated_by>Basina.Akash@ust.com</sys_updated_by>
+                        <sys_updated_on>2025-12-19 09:01:44</sys_updated_on>
+                        <value>false</value>
+                    </sys_portal_preferences>
+                    <sys_portal_preferences action="INSERT_OR_UPDATE">
+                        <name>show_border</name>
+                        <portal_section display_value="Created 2025-12-19 14:22:57">501c3a132bfdf250d16df709f291bf3a</portal_section>
+                        <sys_created_by>Basina.Akash@ust.com</sys_created_by>
+                        <sys_created_on>2025-12-19 09:01:44</sys_created_on>
+                        <sys_id>891eb6572bfdf250d16df709f291bfd2</sys_id>
+                        <sys_mod_count>0</sys_mod_count>
+                        <sys_updated_by>Basina.Akash@ust.com</sys_updated_by>
+                        <sys_updated_on>2025-12-19 09:01:44</sys_updated_on>
+                        <value>true</value>
+                    </sys_portal_preferences>
+                    <sys_portal_preferences action="INSERT_OR_UPDATE">
+                        <name>real_time</name>
+                        <portal_section display_value="Created 2025-12-19 14:22:57">501c3a132bfdf250d16df709f291bf3a</portal_section>
+                        <sys_created_by>Basina.Akash@ust.com</sys_created_by>
+                        <sys_created_on>2025-12-19 09:01:44</sys_created_on>
+                        <sys_id>891eb6572bfdf250d16df709f291bfd3</sys_id>
+                        <sys_mod_count>0</sys_mod_count>
+                        <sys_updated_by>Basina.Akash@ust.com</sys_updated_by>
+                        <sys_updated_on>2025-12-19 09:01:44</sys_updated_on>
+                        <value>false</value>
+                    </sys_portal_preferences>
+                    <sys_portal_preferences action="INSERT_OR_UPDATE">
+                        <name>publisher_widget</name>
+                        <portal_section display_value="Created 2025-12-19 14:22:57">501c3a132bfdf250d16df709f291bf3a</portal_section>
+                        <sys_created_by>Basina.Akash@ust.com</sys_created_by>
+                        <sys_created_on>2025-12-19 09:01:44</sys_created_on>
+                        <sys_id>8d1eb6572bfdf250d16df709f291bfd2</sys_id>
+                        <sys_mod_count>0</sys_mod_count>
+                        <sys_updated_by>Basina.Akash@ust.com</sys_updated_by>
+                        <sys_updated_on>2025-12-19 09:01:44</sys_updated_on>
+                        <value>false</value>
+                    </sys_portal_preferences>
+                    <sys_portal_preferences action="INSERT_OR_UPDATE">
+                        <name>title_color</name>
+                        <portal_section display_value="Created 2025-12-19 14:22:57">501c3a132bfdf250d16df709f291bf3a</portal_section>
+                        <sys_created_by>Basina.Akash@ust.com</sys_created_by>
+                        <sys_created_on>2025-12-19 09:01:44</sys_created_on>
+                        <sys_id>8d1eb6572bfdf250d16df709f291bfd3</sys_id>
+                        <sys_mod_count>0</sys_mod_count>
+                        <sys_updated_by>Basina.Akash@ust.com</sys_updated_by>
+                        <sys_updated_on>2025-12-19 09:01:44</sys_updated_on>
+                        <value>#e2e2e2</value>
+                    </sys_portal_preferences>
+                    <sys_portal_preferences action="INSERT_OR_UPDATE">
+                        <name>renderer</name>
+                        <portal_section display_value="Created 2025-12-19 14:22:57">501c3a132bfdf250d16df709f291bf3a</portal_section>
+                        <sys_created_by>Basina.Akash@ust.com</sys_created_by>
+                        <sys_created_on>2025-12-19 08:52:57</sys_created_on>
+                        <sys_id>9c1c3a132bfdf250d16df709f291bf3a</sys_id>
+                        <sys_mod_count>0</sys_mod_count>
+                        <sys_updated_by>Basina.Akash@ust.com</sys_updated_by>
+                        <sys_updated_on>2025-12-19 08:52:57</sys_updated_on>
+                        <value>com.glide.ui.portal.RenderReport</value>
+                    </sys_portal_preferences>
+                    <sys_portal_preferences action="INSERT_OR_UPDATE">
+                        <name>sys_id</name>
+                        <portal_section display_value="Created 2025-12-19 14:22:57">501c3a132bfdf250d16df709f291bf3a</portal_section>
+                        <sys_created_by>Basina.Akash@ust.com</sys_created_by>
+                        <sys_created_on>2025-12-19 08:52:57</sys_created_on>
+                        <sys_id>d41c3a132bfdf250d16df709f291bf3a</sys_id>
+                        <sys_mod_count>1</sys_mod_count>
+                        <sys_updated_by>Basina.Akash@ust.com</sys_updated_by>
+                        <sys_updated_on>2025-12-19 09:01:03</sys_updated_on>
+                        <value>3eed7e932bfdf250d16df709f291bf25</value>
+                    </sys_portal_preferences>
+                    <sys_portal_preferences action="INSERT_OR_UPDATE">
+                        <name>title</name>
+                        <portal_section display_value="Created 2025-12-19 14:22:57">501c3a132bfdf250d16df709f291bf3a</portal_section>
+                        <sys_created_by>Basina.Akash@ust.com</sys_created_by>
+                        <sys_created_on>2025-12-19 08:52:57</sys_created_on>
+                        <sys_id>d41c3a132bfdf250d16df709f291bf3b</sys_id>
+                        <sys_mod_count>1</sys_mod_count>
+                        <sys_updated_by>Basina.Akash@ust.com</sys_updated_by>
+                        <sys_updated_on>2025-12-19 09:01:03</sys_updated_on>
+                        <value>Ticket Aging Trend</value>
+                    </sys_portal_preferences>
+                </related_items_node>
+            </sys_portal>
+            <sys_portal action="INSERT_OR_UPDATE">
+                <dropzone/>
+                <offset/>
+                <page display_value="Engagement Metrics - Backlog and Aging">45aa354f2bb57250d16df709f291bf1f</page>
+                <summary>Tickets Approaching SLA Breach - P1</summary>
+                <sys_created_by>Brahmandlapally.Varun@ust.com</sys_created_by>
+                <sys_created_on>2026-01-04 12:39:20</sys_created_on>
+                <sys_id>5059ce2883d2b6143be7a7d0deaad3bd</sys_id>
+                <sys_mod_count>1</sys_mod_count>
+                <sys_updated_by>Brahmandlapally.Varun@ust.com</sys_updated_by>
+                <sys_updated_on>2026-01-04 12:39:20</sys_updated_on>
+                <related_items_node>
+                    <sys_portal_preferences action="INSERT_OR_UPDATE">
+                        <name>title</name>
+                        <portal_section display_value="Created 2026-01-04 18:09:20">5059ce2883d2b6143be7a7d0deaad3bd</portal_section>
+                        <sys_created_by>Brahmandlapally.Varun@ust.com</sys_created_by>
+                        <sys_created_on>2026-01-04 12:39:20</sys_created_on>
+                        <sys_id>1459ce2883d2b6143be7a7d0deaad3be</sys_id>
+                        <sys_mod_count>0</sys_mod_count>
+                        <sys_updated_by>Brahmandlapally.Varun@ust.com</sys_updated_by>
+                        <sys_updated_on>2026-01-04 12:39:20</sys_updated_on>
+                        <value>Tickets Approaching SLA Breach - P1</value>
+                    </sys_portal_preferences>
+                    <sys_portal_preferences action="INSERT_OR_UPDATE">
+                        <name>renderer</name>
+                        <portal_section display_value="Created 2026-01-04 18:09:20">5059ce2883d2b6143be7a7d0deaad3bd</portal_section>
+                        <sys_created_by>Brahmandlapally.Varun@ust.com</sys_created_by>
+                        <sys_created_on>2026-01-04 12:39:20</sys_created_on>
+                        <sys_id>1859ce2883d2b6143be7a7d0deaad3bd</sys_id>
+                        <sys_mod_count>0</sys_mod_count>
+                        <sys_updated_by>Brahmandlapally.Varun@ust.com</sys_updated_by>
+                        <sys_updated_on>2026-01-04 12:39:20</sys_updated_on>
+                        <value>com.glide.ui.portal.RenderReport</value>
+                    </sys_portal_preferences>
+                    <sys_portal_preferences action="INSERT_OR_UPDATE">
+                        <name>report_type</name>
+                        <portal_section display_value="Created 2026-01-04 18:09:20">5059ce2883d2b6143be7a7d0deaad3bd</portal_section>
+                        <sys_created_by>Brahmandlapally.Varun@ust.com</sys_created_by>
+                        <sys_created_on>2026-01-04 12:39:20</sys_created_on>
+                        <sys_id>5059ce2883d2b6143be7a7d0deaad3be</sys_id>
+                        <sys_mod_count>0</sys_mod_count>
+                        <sys_updated_by>Brahmandlapally.Varun@ust.com</sys_updated_by>
+                        <sys_updated_on>2026-01-04 12:39:20</sys_updated_on>
+                        <value>bar</value>
+                    </sys_portal_preferences>
+                    <sys_portal_preferences action="INSERT_OR_UPDATE">
+                        <name>can_subscribe</name>
+                        <portal_section display_value="Created 2026-01-04 18:09:20">5059ce2883d2b6143be7a7d0deaad3bd</portal_section>
+                        <sys_created_by>Brahmandlapally.Varun@ust.com</sys_created_by>
+                        <sys_created_on>2026-01-04 12:39:20</sys_created_on>
+                        <sys_id>9c59ce2883d2b6143be7a7d0deaad3bd</sys_id>
+                        <sys_mod_count>0</sys_mod_count>
+                        <sys_updated_by>Brahmandlapally.Varun@ust.com</sys_updated_by>
+                        <sys_updated_on>2026-01-04 12:39:20</sys_updated_on>
+                        <value>true</value>
+                    </sys_portal_preferences>
+                    <sys_portal_preferences action="INSERT_OR_UPDATE">
+                        <name>sys_id</name>
+                        <portal_section display_value="Created 2026-01-04 18:09:20">5059ce2883d2b6143be7a7d0deaad3bd</portal_section>
+                        <sys_created_by>Brahmandlapally.Varun@ust.com</sys_created_by>
+                        <sys_created_on>2026-01-04 12:39:20</sys_created_on>
+                        <sys_id>d059ce2883d2b6143be7a7d0deaad3bd</sys_id>
+                        <sys_mod_count>0</sys_mod_count>
+                        <sys_updated_by>Brahmandlapally.Varun@ust.com</sys_updated_by>
+                        <sys_updated_on>2026-01-04 12:39:20</sys_updated_on>
+                        <value>0e3746e483d2b6143be7a7d0deaad3d2</value>
+                    </sys_portal_preferences>
+                    <sys_portal_preferences action="INSERT_OR_UPDATE">
+                        <name>help_text_window</name>
+                        <portal_section display_value="Created 2026-01-04 18:09:20">5059ce2883d2b6143be7a7d0deaad3bd</portal_section>
+                        <sys_created_by>Brahmandlapally.Varun@ust.com</sys_created_by>
+                        <sys_created_on>2026-01-04 12:39:20</sys_created_on>
+                        <sys_id>d859ce2883d2b6143be7a7d0deaad3bd</sys_id>
+                        <sys_mod_count>0</sys_mod_count>
+                        <sys_updated_by>Brahmandlapally.Varun@ust.com</sys_updated_by>
+                        <sys_updated_on>2026-01-04 12:39:20</sys_updated_on>
+                        <value>report_widget_description</value>
+                    </sys_portal_preferences>
+                </related_items_node>
+            </sys_portal>
+            <sys_portal action="INSERT_OR_UPDATE">
+                <dropzone/>
+                <offset/>
+                <page display_value="Engagement Metrics - Backlog and Aging">45aa354f2bb57250d16df709f291bf1f</page>
+                <summary>Opening vs Closure Rate</summary>
+                <sys_created_by>Basina.Akash@ust.com</sys_created_by>
+                <sys_created_on>2025-12-18 09:35:00</sys_created_on>
+                <sys_id>561c31cf2bb57250d16df709f291bf70</sys_id>
+                <sys_mod_count>2</sys_mod_count>
+                <sys_updated_by>Basina.Akash@ust.com</sys_updated_by>
+                <sys_updated_on>2025-12-18 09:37:54</sys_updated_on>
+                <related_items_node>
+                    <sys_portal_preferences action="INSERT_OR_UPDATE">
+                        <name>title_align</name>
+                        <portal_section display_value="Created 2025-12-18 15:05:00">561c31cf2bb57250d16df709f291bf70</portal_section>
+                        <sys_created_by>Basina.Akash@ust.com</sys_created_by>
+                        <sys_created_on>2025-12-19 08:51:22</sys_created_on>
+                        <sys_id>01bb7a132bfdf250d16df709f291bf73</sys_id>
+                        <sys_mod_count>0</sys_mod_count>
+                        <sys_updated_by>Basina.Akash@ust.com</sys_updated_by>
+                        <sys_updated_on>2025-12-19 08:51:22</sys_updated_on>
+                        <value>center</value>
+                    </sys_portal_preferences>
+                    <sys_portal_preferences action="INSERT_OR_UPDATE">
+                        <name>filter_indicator</name>
+                        <portal_section display_value="Created 2025-12-18 15:05:00">561c31cf2bb57250d16df709f291bf70</portal_section>
+                        <sys_created_by>Basina.Akash@ust.com</sys_created_by>
+                        <sys_created_on>2025-12-19 08:51:22</sys_created_on>
+                        <sys_id>01bb7a132bfdf250d16df709f291bf74</sys_id>
+                        <sys_mod_count>0</sys_mod_count>
+                        <sys_updated_by>Basina.Akash@ust.com</sys_updated_by>
+                        <sys_updated_on>2025-12-19 08:51:22</sys_updated_on>
+                        <value>false</value>
+                    </sys_portal_preferences>
+                    <sys_portal_preferences action="INSERT_OR_UPDATE">
+                        <name>show_border</name>
+                        <portal_section display_value="Created 2025-12-18 15:05:00">561c31cf2bb57250d16df709f291bf70</portal_section>
+                        <sys_created_by>Basina.Akash@ust.com</sys_created_by>
+                        <sys_created_on>2025-12-19 08:51:22</sys_created_on>
+                        <sys_id>05bb7a132bfdf250d16df709f291bf73</sys_id>
+                        <sys_mod_count>0</sys_mod_count>
+                        <sys_updated_by>Basina.Akash@ust.com</sys_updated_by>
+                        <sys_updated_on>2025-12-19 08:51:22</sys_updated_on>
+                        <value>true</value>
+                    </sys_portal_preferences>
+                    <sys_portal_preferences action="INSERT_OR_UPDATE">
+                        <name>real_time</name>
+                        <portal_section display_value="Created 2025-12-18 15:05:00">561c31cf2bb57250d16df709f291bf70</portal_section>
+                        <sys_created_by>Basina.Akash@ust.com</sys_created_by>
+                        <sys_created_on>2025-12-19 08:51:22</sys_created_on>
+                        <sys_id>05bb7a132bfdf250d16df709f291bf74</sys_id>
+                        <sys_mod_count>0</sys_mod_count>
+                        <sys_updated_by>Basina.Akash@ust.com</sys_updated_by>
+                        <sys_updated_on>2025-12-19 08:51:22</sys_updated_on>
+                        <value>false</value>
+                    </sys_portal_preferences>
+                    <sys_portal_preferences action="INSERT_OR_UPDATE">
+                        <name>publisher_widget</name>
+                        <portal_section display_value="Created 2025-12-18 15:05:00">561c31cf2bb57250d16df709f291bf70</portal_section>
+                        <sys_created_by>Basina.Akash@ust.com</sys_created_by>
+                        <sys_created_on>2025-12-19 08:51:22</sys_created_on>
+                        <sys_id>09bb7a132bfdf250d16df709f291bf73</sys_id>
+                        <sys_mod_count>0</sys_mod_count>
+                        <sys_updated_by>Basina.Akash@ust.com</sys_updated_by>
+                        <sys_updated_on>2025-12-19 08:51:22</sys_updated_on>
+                        <value>false</value>
+                    </sys_portal_preferences>
+                    <sys_portal_preferences action="INSERT_OR_UPDATE">
+                        <name>title_color</name>
+                        <portal_section display_value="Created 2025-12-18 15:05:00">561c31cf2bb57250d16df709f291bf70</portal_section>
+                        <sys_created_by>Basina.Akash@ust.com</sys_created_by>
+                        <sys_created_on>2025-12-19 08:51:22</sys_created_on>
+                        <sys_id>09bb7a132bfdf250d16df709f291bf74</sys_id>
+                        <sys_mod_count>0</sys_mod_count>
+                        <sys_updated_by>Basina.Akash@ust.com</sys_updated_by>
+                        <sys_updated_on>2025-12-19 08:51:22</sys_updated_on>
+                        <value>#e2e2e2</value>
+                    </sys_portal_preferences>
+                    <sys_portal_preferences action="INSERT_OR_UPDATE">
+                        <name>show_header</name>
+                        <portal_section display_value="Created 2025-12-18 15:05:00">561c31cf2bb57250d16df709f291bf70</portal_section>
+                        <sys_created_by>Basina.Akash@ust.com</sys_created_by>
+                        <sys_created_on>2025-12-19 08:51:22</sys_created_on>
+                        <sys_id>0dbb7a132bfdf250d16df709f291bf72</sys_id>
+                        <sys_mod_count>0</sys_mod_count>
+                        <sys_updated_by>Basina.Akash@ust.com</sys_updated_by>
+                        <sys_updated_on>2025-12-19 08:51:22</sys_updated_on>
+                        <value>true</value>
+                    </sys_portal_preferences>
+                    <sys_portal_preferences action="INSERT_OR_UPDATE">
+                        <name>subscriber_widget</name>
+                        <portal_section display_value="Created 2025-12-18 15:05:00">561c31cf2bb57250d16df709f291bf70</portal_section>
+                        <sys_created_by>Basina.Akash@ust.com</sys_created_by>
+                        <sys_created_on>2025-12-19 08:51:22</sys_created_on>
+                        <sys_id>0dbb7a132bfdf250d16df709f291bf73</sys_id>
+                        <sys_mod_count>0</sys_mod_count>
+                        <sys_updated_by>Basina.Akash@ust.com</sys_updated_by>
+                        <sys_updated_on>2025-12-19 08:51:22</sys_updated_on>
+                        <value>false</value>
+                    </sys_portal_preferences>
+                    <sys_portal_preferences action="INSERT_OR_UPDATE">
+                        <name>header_color</name>
+                        <portal_section display_value="Created 2025-12-18 15:05:00">561c31cf2bb57250d16df709f291bf70</portal_section>
+                        <sys_created_by>Basina.Akash@ust.com</sys_created_by>
+                        <sys_created_on>2025-12-19 08:51:22</sys_created_on>
+                        <sys_id>0dbb7a132bfdf250d16df709f291bf74</sys_id>
+                        <sys_mod_count>0</sys_mod_count>
+                        <sys_updated_by>Basina.Akash@ust.com</sys_updated_by>
+                        <sys_updated_on>2025-12-19 08:51:22</sys_updated_on>
+                        <value>#183673</value>
+                    </sys_portal_preferences>
+                    <sys_portal_preferences action="INSERT_OR_UPDATE">
+                        <name>help_text_window</name>
+                        <portal_section display_value="Created 2025-12-18 15:05:00">561c31cf2bb57250d16df709f291bf70</portal_section>
+                        <sys_created_by>Basina.Akash@ust.com</sys_created_by>
+                        <sys_created_on>2025-12-18 09:35:00</sys_created_on>
+                        <sys_id>121c31cf2bb57250d16df709f291bf71</sys_id>
+                        <sys_mod_count>0</sys_mod_count>
+                        <sys_updated_by>Basina.Akash@ust.com</sys_updated_by>
+                        <sys_updated_on>2025-12-18 09:35:00</sys_updated_on>
+                        <value>report_widget_description</value>
+                    </sys_portal_preferences>
+                    <sys_portal_preferences action="INSERT_OR_UPDATE">
+                        <name>renderer</name>
+                        <portal_section display_value="Created 2025-12-18 15:05:00">561c31cf2bb57250d16df709f291bf70</portal_section>
+                        <sys_created_by>Basina.Akash@ust.com</sys_created_by>
+                        <sys_created_on>2025-12-18 09:35:00</sys_created_on>
+                        <sys_id>5e1c31cf2bb57250d16df709f291bf70</sys_id>
+                        <sys_mod_count>0</sys_mod_count>
+                        <sys_updated_by>Basina.Akash@ust.com</sys_updated_by>
+                        <sys_updated_on>2025-12-18 09:35:00</sys_updated_on>
+                        <value>com.glide.ui.portal.RenderReport</value>
+                    </sys_portal_preferences>
+                    <sys_portal_preferences action="INSERT_OR_UPDATE">
+                        <name>title</name>
+                        <portal_section display_value="Created 2025-12-18 15:05:00">561c31cf2bb57250d16df709f291bf70</portal_section>
+                        <sys_created_by>Basina.Akash@ust.com</sys_created_by>
+                        <sys_created_on>2025-12-18 09:35:00</sys_created_on>
+                        <sys_id>961c31cf2bb57250d16df709f291bf71</sys_id>
+                        <sys_mod_count>1</sys_mod_count>
+                        <sys_updated_by>Basina.Akash@ust.com</sys_updated_by>
+                        <sys_updated_on>2025-12-18 09:37:54</sys_updated_on>
+                        <value>Opening vs Closure Rate</value>
+                    </sys_portal_preferences>
+                    <sys_portal_preferences action="INSERT_OR_UPDATE">
+                        <name>show_title</name>
+                        <portal_section display_value="Created 2025-12-18 15:05:00">561c31cf2bb57250d16df709f291bf70</portal_section>
+                        <sys_created_by>Basina.Akash@ust.com</sys_created_by>
+                        <sys_created_on>2025-12-19 08:51:22</sys_created_on>
+                        <sys_id>c1bb7a132bfdf250d16df709f291bf72</sys_id>
+                        <sys_mod_count>0</sys_mod_count>
+                        <sys_updated_by>Basina.Akash@ust.com</sys_updated_by>
+                        <sys_updated_on>2025-12-19 08:51:22</sys_updated_on>
+                        <value>true</value>
+                    </sys_portal_preferences>
+                    <sys_portal_preferences action="INSERT_OR_UPDATE">
+                        <name>can_subscribe</name>
+                        <portal_section display_value="Created 2025-12-18 15:05:00">561c31cf2bb57250d16df709f291bf70</portal_section>
+                        <sys_created_by>Basina.Akash@ust.com</sys_created_by>
+                        <sys_created_on>2025-12-18 09:35:00</sys_created_on>
+                        <sys_id>d21c31cf2bb57250d16df709f291bf71</sys_id>
+                        <sys_mod_count>0</sys_mod_count>
+                        <sys_updated_by>Basina.Akash@ust.com</sys_updated_by>
+                        <sys_updated_on>2025-12-18 09:35:00</sys_updated_on>
+                        <value>true</value>
+                    </sys_portal_preferences>
+                    <sys_portal_preferences action="INSERT_OR_UPDATE">
+                        <name>sys_id</name>
+                        <portal_section display_value="Created 2025-12-18 15:05:00">561c31cf2bb57250d16df709f291bf70</portal_section>
+                        <sys_created_by>Basina.Akash@ust.com</sys_created_by>
+                        <sys_created_on>2025-12-18 09:35:00</sys_created_on>
+                        <sys_id>d61c31cf2bb57250d16df709f291bf70</sys_id>
+                        <sys_mod_count>1</sys_mod_count>
+                        <sys_updated_by>Basina.Akash@ust.com</sys_updated_by>
+                        <sys_updated_on>2025-12-18 09:37:54</sys_updated_on>
+                        <value>c5cc75872bf57250d16df709f291bf45</value>
+                    </sys_portal_preferences>
+                </related_items_node>
+            </sys_portal>
+            <sys_portal action="INSERT_OR_UPDATE">
+                <dropzone/>
+                <offset/>
+                <page display_value="Engagement Metrics - Backlog and Aging">45aa354f2bb57250d16df709f291bf1f</page>
+                <summary>Tickets Approaching SLA Breach - P2</summary>
+                <sys_created_by>Brahmandlapally.Varun@ust.com</sys_created_by>
+                <sys_created_on>2026-01-04 12:40:00</sys_created_on>
+                <sys_id>5e79c66c83d2b6143be7a7d0deaad3a7</sys_id>
+                <sys_mod_count>1</sys_mod_count>
+                <sys_updated_by>Brahmandlapally.Varun@ust.com</sys_updated_by>
+                <sys_updated_on>2026-01-04 12:40:00</sys_updated_on>
+                <related_items_node>
+                    <sys_portal_preferences action="INSERT_OR_UPDATE">
+                        <name>title</name>
+                        <portal_section display_value="Created 2026-01-04 18:10:00">5e79c66c83d2b6143be7a7d0deaad3a7</portal_section>
+                        <sys_created_by>Brahmandlapally.Varun@ust.com</sys_created_by>
+                        <sys_created_on>2026-01-04 12:40:00</sys_created_on>
+                        <sys_id>1279c66c83d2b6143be7a7d0deaad3a9</sys_id>
+                        <sys_mod_count>0</sys_mod_count>
+                        <sys_updated_by>Brahmandlapally.Varun@ust.com</sys_updated_by>
+                        <sys_updated_on>2026-01-04 12:40:00</sys_updated_on>
+                        <value>Tickets Approaching SLA Breach - P2</value>
+                    </sys_portal_preferences>
+                    <sys_portal_preferences action="INSERT_OR_UPDATE">
+                        <name>renderer</name>
+                        <portal_section display_value="Created 2026-01-04 18:10:00">5e79c66c83d2b6143be7a7d0deaad3a7</portal_section>
+                        <sys_created_by>Brahmandlapally.Varun@ust.com</sys_created_by>
+                        <sys_created_on>2026-01-04 12:40:00</sys_created_on>
+                        <sys_id>1679c66c83d2b6143be7a7d0deaad3a8</sys_id>
+                        <sys_mod_count>0</sys_mod_count>
+                        <sys_updated_by>Brahmandlapally.Varun@ust.com</sys_updated_by>
+                        <sys_updated_on>2026-01-04 12:40:00</sys_updated_on>
+                        <value>com.glide.ui.portal.RenderReport</value>
+                    </sys_portal_preferences>
+                    <sys_portal_preferences action="INSERT_OR_UPDATE">
+                        <name>report_type</name>
+                        <portal_section display_value="Created 2026-01-04 18:10:00">5e79c66c83d2b6143be7a7d0deaad3a7</portal_section>
+                        <sys_created_by>Brahmandlapally.Varun@ust.com</sys_created_by>
+                        <sys_created_on>2026-01-04 12:40:00</sys_created_on>
+                        <sys_id>5e79c66c83d2b6143be7a7d0deaad3a8</sys_id>
+                        <sys_mod_count>0</sys_mod_count>
+                        <sys_updated_by>Brahmandlapally.Varun@ust.com</sys_updated_by>
+                        <sys_updated_on>2026-01-04 12:40:00</sys_updated_on>
+                        <value>bar</value>
+                    </sys_portal_preferences>
+                    <sys_portal_preferences action="INSERT_OR_UPDATE">
+                        <name>can_subscribe</name>
+                        <portal_section display_value="Created 2026-01-04 18:10:00">5e79c66c83d2b6143be7a7d0deaad3a7</portal_section>
+                        <sys_created_by>Brahmandlapally.Varun@ust.com</sys_created_by>
+                        <sys_created_on>2026-01-04 12:40:00</sys_created_on>
+                        <sys_id>9a79c66c83d2b6143be7a7d0deaad3a8</sys_id>
+                        <sys_mod_count>0</sys_mod_count>
+                        <sys_updated_by>Brahmandlapally.Varun@ust.com</sys_updated_by>
+                        <sys_updated_on>2026-01-04 12:40:00</sys_updated_on>
+                        <value>true</value>
+                    </sys_portal_preferences>
+                    <sys_portal_preferences action="INSERT_OR_UPDATE">
+                        <name>help_text_window</name>
+                        <portal_section display_value="Created 2026-01-04 18:10:00">5e79c66c83d2b6143be7a7d0deaad3a7</portal_section>
+                        <sys_created_by>Brahmandlapally.Varun@ust.com</sys_created_by>
+                        <sys_created_on>2026-01-04 12:40:00</sys_created_on>
+                        <sys_id>d679c66c83d2b6143be7a7d0deaad3a8</sys_id>
+                        <sys_mod_count>0</sys_mod_count>
+                        <sys_updated_by>Brahmandlapally.Varun@ust.com</sys_updated_by>
+                        <sys_updated_on>2026-01-04 12:40:00</sys_updated_on>
+                        <value>report_widget_description</value>
+                    </sys_portal_preferences>
+                    <sys_portal_preferences action="INSERT_OR_UPDATE">
+                        <name>sys_id</name>
+                        <portal_section display_value="Created 2026-01-04 18:10:00">5e79c66c83d2b6143be7a7d0deaad3a7</portal_section>
+                        <sys_created_by>Brahmandlapally.Varun@ust.com</sys_created_by>
+                        <sys_created_on>2026-01-04 12:40:00</sys_created_on>
+                        <sys_id>de79c66c83d2b6143be7a7d0deaad3a7</sys_id>
+                        <sys_mod_count>0</sys_mod_count>
+                        <sys_updated_by>Brahmandlapally.Varun@ust.com</sys_updated_by>
+                        <sys_updated_on>2026-01-04 12:40:00</sys_updated_on>
+                        <value>f67882e483d2b6143be7a7d0deaad389</value>
+                    </sys_portal_preferences>
+                </related_items_node>
+            </sys_portal>
+            <sys_portal action="INSERT_OR_UPDATE">
+                <dropzone/>
+                <offset/>
+                <page display_value="Engagement Metrics - Backlog and Aging">45aa354f2bb57250d16df709f291bf1f</page>
+                <summary>Tickets Approaching SLA Breach - P4</summary>
+                <sys_created_by>Brahmandlapally.Varun@ust.com</sys_created_by>
+                <sys_created_on>2026-01-04 12:41:03</sys_created_on>
+                <sys_id>65b9c2ac83d2b6143be7a7d0deaad3c4</sys_id>
+                <sys_mod_count>1</sys_mod_count>
+                <sys_updated_by>Brahmandlapally.Varun@ust.com</sys_updated_by>
+                <sys_updated_on>2026-01-04 12:41:03</sys_updated_on>
+                <related_items_node>
+                    <sys_portal_preferences action="INSERT_OR_UPDATE">
+                        <name>title</name>
+                        <portal_section display_value="Created 2026-01-04 18:11:03">65b9c2ac83d2b6143be7a7d0deaad3c4</portal_section>
+                        <sys_created_by>Brahmandlapally.Varun@ust.com</sys_created_by>
+                        <sys_created_on>2026-01-04 12:41:03</sys_created_on>
+                        <sys_id>29b9c2ac83d2b6143be7a7d0deaad3c5</sys_id>
+                        <sys_mod_count>0</sys_mod_count>
+                        <sys_updated_by>Brahmandlapally.Varun@ust.com</sys_updated_by>
+                        <sys_updated_on>2026-01-04 12:41:03</sys_updated_on>
+                        <value>Tickets Approaching SLA Breach - P4</value>
+                    </sys_portal_preferences>
+                    <sys_portal_preferences action="INSERT_OR_UPDATE">
+                        <name>renderer</name>
+                        <portal_section display_value="Created 2026-01-04 18:11:03">65b9c2ac83d2b6143be7a7d0deaad3c4</portal_section>
+                        <sys_created_by>Brahmandlapally.Varun@ust.com</sys_created_by>
+                        <sys_created_on>2026-01-04 12:41:03</sys_created_on>
+                        <sys_id>2db9c2ac83d2b6143be7a7d0deaad3c4</sys_id>
+                        <sys_mod_count>0</sys_mod_count>
+                        <sys_updated_by>Brahmandlapally.Varun@ust.com</sys_updated_by>
+                        <sys_updated_on>2026-01-04 12:41:03</sys_updated_on>
+                        <value>com.glide.ui.portal.RenderReport</value>
+                    </sys_portal_preferences>
+                    <sys_portal_preferences action="INSERT_OR_UPDATE">
+                        <name>report_type</name>
+                        <portal_section display_value="Created 2026-01-04 18:11:03">65b9c2ac83d2b6143be7a7d0deaad3c4</portal_section>
+                        <sys_created_by>Brahmandlapally.Varun@ust.com</sys_created_by>
+                        <sys_created_on>2026-01-04 12:41:03</sys_created_on>
+                        <sys_id>65b9c2ac83d2b6143be7a7d0deaad3c5</sys_id>
+                        <sys_mod_count>0</sys_mod_count>
+                        <sys_updated_by>Brahmandlapally.Varun@ust.com</sys_updated_by>
+                        <sys_updated_on>2026-01-04 12:41:03</sys_updated_on>
+                        <value>bar</value>
+                    </sys_portal_preferences>
+                    <sys_portal_preferences action="INSERT_OR_UPDATE">
+                        <name>can_subscribe</name>
+                        <portal_section display_value="Created 2026-01-04 18:11:03">65b9c2ac83d2b6143be7a7d0deaad3c4</portal_section>
+                        <sys_created_by>Brahmandlapally.Varun@ust.com</sys_created_by>
+                        <sys_created_on>2026-01-04 12:41:03</sys_created_on>
+                        <sys_id>a1b9c2ac83d2b6143be7a7d0deaad3c5</sys_id>
+                        <sys_mod_count>0</sys_mod_count>
+                        <sys_updated_by>Brahmandlapally.Varun@ust.com</sys_updated_by>
+                        <sys_updated_on>2026-01-04 12:41:03</sys_updated_on>
+                        <value>true</value>
+                    </sys_portal_preferences>
+                    <sys_portal_preferences action="INSERT_OR_UPDATE">
+                        <name>sys_id</name>
+                        <portal_section display_value="Created 2026-01-04 18:11:03">65b9c2ac83d2b6143be7a7d0deaad3c4</portal_section>
+                        <sys_created_by>Brahmandlapally.Varun@ust.com</sys_created_by>
+                        <sys_created_on>2026-01-04 12:41:03</sys_created_on>
+                        <sys_id>e5b9c2ac83d2b6143be7a7d0deaad3c4</sys_id>
+                        <sys_mod_count>0</sys_mod_count>
+                        <sys_updated_by>Brahmandlapally.Varun@ust.com</sys_updated_by>
+                        <sys_updated_on>2026-01-04 12:41:03</sys_updated_on>
+                        <value>e598422883d2b6143be7a7d0deaad3ef</value>
+                    </sys_portal_preferences>
+                    <sys_portal_preferences action="INSERT_OR_UPDATE">
+                        <name>help_text_window</name>
+                        <portal_section display_value="Created 2026-01-04 18:11:03">65b9c2ac83d2b6143be7a7d0deaad3c4</portal_section>
+                        <sys_created_by>Brahmandlapally.Varun@ust.com</sys_created_by>
+                        <sys_created_on>2026-01-04 12:41:03</sys_created_on>
+                        <sys_id>edb9c2ac83d2b6143be7a7d0deaad3c4</sys_id>
+                        <sys_mod_count>0</sys_mod_count>
+                        <sys_updated_by>Brahmandlapally.Varun@ust.com</sys_updated_by>
+                        <sys_updated_on>2026-01-04 12:41:03</sys_updated_on>
+                        <value>report_widget_description</value>
+                    </sys_portal_preferences>
+                </related_items_node>
+            </sys_portal>
+            <sys_portal action="INSERT_OR_UPDATE">
+                <dropzone/>
+                <offset/>
+                <page display_value="Engagement Metrics - Backlog and Aging">45aa354f2bb57250d16df709f291bf1f</page>
+                <summary>Open Ticket</summary>
+                <sys_created_by>Basina.Akash@ust.com</sys_created_by>
+                <sys_created_on>2025-12-18 09:32:42</sys_created_on>
+                <sys_id>709bf50f2bb57250d16df709f291bf55</sys_id>
+                <sys_mod_count>1</sys_mod_count>
+                <sys_updated_by>Basina.Akash@ust.com</sys_updated_by>
+                <sys_updated_on>2025-12-18 09:32:42</sys_updated_on>
+                <related_items_node>
+                    <sys_portal_preferences action="INSERT_OR_UPDATE">
+                        <name>can_subscribe</name>
+                        <portal_section display_value="Created 2025-12-18 15:02:42">709bf50f2bb57250d16df709f291bf55</portal_section>
+                        <sys_created_by>Basina.Akash@ust.com</sys_created_by>
+                        <sys_created_on>2025-12-18 09:32:42</sys_created_on>
+                        <sys_id>349bf50f2bb57250d16df709f291bf56</sys_id>
+                        <sys_mod_count>0</sys_mod_count>
+                        <sys_updated_by>Basina.Akash@ust.com</sys_updated_by>
+                        <sys_updated_on>2025-12-18 09:32:42</sys_updated_on>
+                        <value>true</value>
+                    </sys_portal_preferences>
+                    <sys_portal_preferences action="INSERT_OR_UPDATE">
+                        <name>renderer</name>
+                        <portal_section display_value="Created 2025-12-18 15:02:42">709bf50f2bb57250d16df709f291bf55</portal_section>
+                        <sys_created_by>Basina.Akash@ust.com</sys_created_by>
+                        <sys_created_on>2025-12-18 09:32:42</sys_created_on>
+                        <sys_id>389bf50f2bb57250d16df709f291bf55</sys_id>
+                        <sys_mod_count>0</sys_mod_count>
+                        <sys_updated_by>Basina.Akash@ust.com</sys_updated_by>
+                        <sys_updated_on>2025-12-18 09:32:42</sys_updated_on>
+                        <value>com.glide.ui.portal.RenderReport</value>
+                    </sys_portal_preferences>
+                    <sys_portal_preferences action="INSERT_OR_UPDATE">
+                        <name>can_real_time</name>
+                        <portal_section display_value="Created 2025-12-18 15:02:42">709bf50f2bb57250d16df709f291bf55</portal_section>
+                        <sys_created_by>Basina.Akash@ust.com</sys_created_by>
+                        <sys_created_on>2025-12-18 09:32:42</sys_created_on>
+                        <sys_id>709bf50f2bb57250d16df709f291bf56</sys_id>
+                        <sys_mod_count>0</sys_mod_count>
+                        <sys_updated_by>Basina.Akash@ust.com</sys_updated_by>
+                        <sys_updated_on>2025-12-18 09:32:42</sys_updated_on>
+                        <value>true</value>
+                    </sys_portal_preferences>
+                    <sys_portal_preferences action="INSERT_OR_UPDATE">
+                        <name>title</name>
+                        <portal_section display_value="Created 2025-12-18 15:02:42">709bf50f2bb57250d16df709f291bf55</portal_section>
+                        <sys_created_by>Basina.Akash@ust.com</sys_created_by>
+                        <sys_created_on>2025-12-18 09:32:42</sys_created_on>
+                        <sys_id>b89bf50f2bb57250d16df709f291bf56</sys_id>
+                        <sys_mod_count>0</sys_mod_count>
+                        <sys_updated_by>Basina.Akash@ust.com</sys_updated_by>
+                        <sys_updated_on>2025-12-18 09:32:42</sys_updated_on>
+                        <value>Open Ticket</value>
+                    </sys_portal_preferences>
+                    <sys_portal_preferences action="INSERT_OR_UPDATE">
+                        <name>is_realtime_supported</name>
+                        <portal_section display_value="Created 2025-12-18 15:02:42">709bf50f2bb57250d16df709f291bf55</portal_section>
+                        <sys_created_by>Basina.Akash@ust.com</sys_created_by>
+                        <sys_created_on>2025-12-18 09:32:42</sys_created_on>
+                        <sys_id>bc9bf50f2bb57250d16df709f291bf55</sys_id>
+                        <sys_mod_count>0</sys_mod_count>
+                        <sys_updated_by>Basina.Akash@ust.com</sys_updated_by>
+                        <sys_updated_on>2025-12-18 09:32:42</sys_updated_on>
+                        <value>true</value>
+                    </sys_portal_preferences>
+                    <sys_portal_preferences action="INSERT_OR_UPDATE">
+                        <name>show_header</name>
+                        <portal_section display_value="Created 2025-12-18 15:02:42">709bf50f2bb57250d16df709f291bf55</portal_section>
+                        <sys_created_by>Basina.Akash@ust.com</sys_created_by>
+                        <sys_created_on>2025-12-18 09:34:09</sys_created_on>
+                        <sys_id>c2ebf5472bf57250d16df709f291bffd</sys_id>
+                        <sys_mod_count>0</sys_mod_count>
+                        <sys_updated_by>Basina.Akash@ust.com</sys_updated_by>
+                        <sys_updated_on>2025-12-18 09:34:09</sys_updated_on>
+                        <value>true</value>
+                    </sys_portal_preferences>
+                    <sys_portal_preferences action="INSERT_OR_UPDATE">
+                        <name>subscriber_widget</name>
+                        <portal_section display_value="Created 2025-12-18 15:02:42">709bf50f2bb57250d16df709f291bf55</portal_section>
+                        <sys_created_by>Basina.Akash@ust.com</sys_created_by>
+                        <sys_created_on>2025-12-18 09:34:09</sys_created_on>
+                        <sys_id>c2ebf5472bf57250d16df709f291bffe</sys_id>
+                        <sys_mod_count>0</sys_mod_count>
+                        <sys_updated_by>Basina.Akash@ust.com</sys_updated_by>
+                        <sys_updated_on>2025-12-18 09:34:09</sys_updated_on>
+                        <value>false</value>
+                    </sys_portal_preferences>
+                    <sys_portal_preferences action="INSERT_OR_UPDATE">
+                        <name>header_color</name>
+                        <portal_section display_value="Created 2025-12-18 15:02:42">709bf50f2bb57250d16df709f291bf55</portal_section>
+                        <sys_created_by>Basina.Akash@ust.com</sys_created_by>
+                        <sys_created_on>2025-12-18 09:34:09</sys_created_on>
+                        <sys_id>c2ebf5472bf57250d16df709f291bfff</sys_id>
+                        <sys_mod_count>0</sys_mod_count>
+                        <sys_updated_by>Basina.Akash@ust.com</sys_updated_by>
+                        <sys_updated_on>2025-12-18 09:34:09</sys_updated_on>
+                        <value>#183673</value>
+                    </sys_portal_preferences>
+                    <sys_portal_preferences action="INSERT_OR_UPDATE">
+                        <name>title_align</name>
+                        <portal_section display_value="Created 2025-12-18 15:02:42">709bf50f2bb57250d16df709f291bf55</portal_section>
+                        <sys_created_by>Basina.Akash@ust.com</sys_created_by>
+                        <sys_created_on>2025-12-18 09:34:09</sys_created_on>
+                        <sys_id>c6ebf5472bf57250d16df709f291bffd</sys_id>
+                        <sys_mod_count>0</sys_mod_count>
+                        <sys_updated_by>Basina.Akash@ust.com</sys_updated_by>
+                        <sys_updated_on>2025-12-18 09:34:09</sys_updated_on>
+                        <value>center</value>
+                    </sys_portal_preferences>
+                    <sys_portal_preferences action="INSERT_OR_UPDATE">
+                        <name>filter_indicator</name>
+                        <portal_section display_value="Created 2025-12-18 15:02:42">709bf50f2bb57250d16df709f291bf55</portal_section>
+                        <sys_created_by>Basina.Akash@ust.com</sys_created_by>
+                        <sys_created_on>2025-12-18 09:34:09</sys_created_on>
+                        <sys_id>c6ebf5472bf57250d16df709f291bffe</sys_id>
+                        <sys_mod_count>0</sys_mod_count>
+                        <sys_updated_by>Basina.Akash@ust.com</sys_updated_by>
+                        <sys_updated_on>2025-12-18 09:34:09</sys_updated_on>
+                        <value>false</value>
+                    </sys_portal_preferences>
+                    <sys_portal_preferences action="INSERT_OR_UPDATE">
+                        <name>show_border</name>
+                        <portal_section display_value="Created 2025-12-18 15:02:42">709bf50f2bb57250d16df709f291bf55</portal_section>
+                        <sys_created_by>Basina.Akash@ust.com</sys_created_by>
+                        <sys_created_on>2025-12-18 09:34:09</sys_created_on>
+                        <sys_id>caebf5472bf57250d16df709f291bffd</sys_id>
+                        <sys_mod_count>0</sys_mod_count>
+                        <sys_updated_by>Basina.Akash@ust.com</sys_updated_by>
+                        <sys_updated_on>2025-12-18 09:34:09</sys_updated_on>
+                        <value>true</value>
+                    </sys_portal_preferences>
+                    <sys_portal_preferences action="INSERT_OR_UPDATE">
+                        <name>real_time</name>
+                        <portal_section display_value="Created 2025-12-18 15:02:42">709bf50f2bb57250d16df709f291bf55</portal_section>
+                        <sys_created_by>Basina.Akash@ust.com</sys_created_by>
+                        <sys_created_on>2025-12-18 09:34:09</sys_created_on>
+                        <sys_id>caebf5472bf57250d16df709f291bffe</sys_id>
+                        <sys_mod_count>0</sys_mod_count>
+                        <sys_updated_by>Basina.Akash@ust.com</sys_updated_by>
+                        <sys_updated_on>2025-12-18 09:34:09</sys_updated_on>
+                        <value>false</value>
+                    </sys_portal_preferences>
+                    <sys_portal_preferences action="INSERT_OR_UPDATE">
+                        <name>show_title</name>
+                        <portal_section display_value="Created 2025-12-18 15:02:42">709bf50f2bb57250d16df709f291bf55</portal_section>
+                        <sys_created_by>Basina.Akash@ust.com</sys_created_by>
+                        <sys_created_on>2025-12-18 09:34:09</sys_created_on>
+                        <sys_id>ceebf5472bf57250d16df709f291bffc</sys_id>
+                        <sys_mod_count>0</sys_mod_count>
+                        <sys_updated_by>Basina.Akash@ust.com</sys_updated_by>
+                        <sys_updated_on>2025-12-18 09:34:09</sys_updated_on>
+                        <value>true</value>
+                    </sys_portal_preferences>
+                    <sys_portal_preferences action="INSERT_OR_UPDATE">
+                        <name>publisher_widget</name>
+                        <portal_section display_value="Created 2025-12-18 15:02:42">709bf50f2bb57250d16df709f291bf55</portal_section>
+                        <sys_created_by>Basina.Akash@ust.com</sys_created_by>
+                        <sys_created_on>2025-12-18 09:34:09</sys_created_on>
+                        <sys_id>ceebf5472bf57250d16df709f291bffd</sys_id>
+                        <sys_mod_count>0</sys_mod_count>
+                        <sys_updated_by>Basina.Akash@ust.com</sys_updated_by>
+                        <sys_updated_on>2025-12-18 09:34:09</sys_updated_on>
+                        <value>false</value>
+                    </sys_portal_preferences>
+                    <sys_portal_preferences action="INSERT_OR_UPDATE">
+                        <name>title_color</name>
+                        <portal_section display_value="Created 2025-12-18 15:02:42">709bf50f2bb57250d16df709f291bf55</portal_section>
+                        <sys_created_by>Basina.Akash@ust.com</sys_created_by>
+                        <sys_created_on>2025-12-18 09:34:09</sys_created_on>
+                        <sys_id>ceebf5472bf57250d16df709f291bffe</sys_id>
+                        <sys_mod_count>0</sys_mod_count>
+                        <sys_updated_by>Basina.Akash@ust.com</sys_updated_by>
+                        <sys_updated_on>2025-12-18 09:34:09</sys_updated_on>
+                        <value>#e2e2e2</value>
+                    </sys_portal_preferences>
+                    <sys_portal_preferences action="INSERT_OR_UPDATE">
+                        <name>sys_id</name>
+                        <portal_section display_value="Created 2025-12-18 15:02:42">709bf50f2bb57250d16df709f291bf55</portal_section>
+                        <sys_created_by>Basina.Akash@ust.com</sys_created_by>
+                        <sys_created_on>2025-12-18 09:32:42</sys_created_on>
+                        <sys_id>f09bf50f2bb57250d16df709f291bf55</sys_id>
+                        <sys_mod_count>0</sys_mod_count>
+                        <sys_updated_by>Basina.Akash@ust.com</sys_updated_by>
+                        <sys_updated_on>2025-12-18 09:32:42</sys_updated_on>
+                        <value>c1082641837db2103be7a7d0deaad3fa</value>
+                    </sys_portal_preferences>
+                    <sys_portal_preferences action="INSERT_OR_UPDATE">
+                        <name>report_type</name>
+                        <portal_section display_value="Created 2025-12-18 15:02:42">709bf50f2bb57250d16df709f291bf55</portal_section>
+                        <sys_created_by>Basina.Akash@ust.com</sys_created_by>
+                        <sys_created_on>2025-12-18 09:32:42</sys_created_on>
+                        <sys_id>f49bf50f2bb57250d16df709f291bf56</sys_id>
+                        <sys_mod_count>0</sys_mod_count>
+                        <sys_updated_by>Basina.Akash@ust.com</sys_updated_by>
+                        <sys_updated_on>2025-12-18 09:32:42</sys_updated_on>
+                        <value>single_score</value>
+                    </sys_portal_preferences>
+                    <sys_portal_preferences action="INSERT_OR_UPDATE">
+                        <name>help_text_window</name>
+                        <portal_section display_value="Created 2025-12-18 15:02:42">709bf50f2bb57250d16df709f291bf55</portal_section>
+                        <sys_created_by>Basina.Akash@ust.com</sys_created_by>
+                        <sys_created_on>2025-12-18 09:32:42</sys_created_on>
+                        <sys_id>f89bf50f2bb57250d16df709f291bf55</sys_id>
+                        <sys_mod_count>0</sys_mod_count>
+                        <sys_updated_by>Basina.Akash@ust.com</sys_updated_by>
+                        <sys_updated_on>2025-12-18 09:32:42</sys_updated_on>
+                        <value>report_widget_description</value>
+                    </sys_portal_preferences>
+                </related_items_node>
+            </sys_portal>
+            <sys_portal action="INSERT_OR_UPDATE">
+                <dropzone/>
+                <offset/>
+                <page display_value="Engagement Metrics - Backlog and Aging">45aa354f2bb57250d16df709f291bf1f</page>
+                <summary>BMI trend</summary>
+                <sys_created_by>Brahmandlapally.Varun@ust.com</sys_created_by>
+                <sys_created_on>2026-01-04 12:37:43</sys_created_on>
+                <sys_id>74f84ae883d2b6143be7a7d0deaad346</sys_id>
+                <sys_mod_count>1</sys_mod_count>
+                <sys_updated_by>Brahmandlapally.Varun@ust.com</sys_updated_by>
+                <sys_updated_on>2026-01-04 12:37:43</sys_updated_on>
+                <related_items_node>
+                    <sys_portal_preferences action="INSERT_OR_UPDATE">
+                        <name>can_subscribe</name>
+                        <portal_section display_value="Created 2026-01-04 18:07:43">74f84ae883d2b6143be7a7d0deaad346</portal_section>
+                        <sys_created_by>Brahmandlapally.Varun@ust.com</sys_created_by>
+                        <sys_created_on>2026-01-04 12:37:43</sys_created_on>
+                        <sys_id>30f84ae883d2b6143be7a7d0deaad348</sys_id>
+                        <sys_mod_count>0</sys_mod_count>
+                        <sys_updated_by>Brahmandlapally.Varun@ust.com</sys_updated_by>
+                        <sys_updated_on>2026-01-04 12:37:43</sys_updated_on>
+                        <value>true</value>
+                    </sys_portal_preferences>
+                    <sys_portal_preferences action="INSERT_OR_UPDATE">
+                        <name>sys_id</name>
+                        <portal_section display_value="Created 2026-01-04 18:07:43">74f84ae883d2b6143be7a7d0deaad346</portal_section>
+                        <sys_created_by>Brahmandlapally.Varun@ust.com</sys_created_by>
+                        <sys_created_on>2026-01-04 12:37:43</sys_created_on>
+                        <sys_id>3cf84ae883d2b6143be7a7d0deaad346</sys_id>
+                        <sys_mod_count>0</sys_mod_count>
+                        <sys_updated_by>Brahmandlapally.Varun@ust.com</sys_updated_by>
+                        <sys_updated_on>2026-01-04 12:37:43</sys_updated_on>
+                        <value>90f4cee083d2b6143be7a7d0deaad32a</value>
+                    </sys_portal_preferences>
+                    <sys_portal_preferences action="INSERT_OR_UPDATE">
+                        <name>help_text_window</name>
+                        <portal_section display_value="Created 2026-01-04 18:07:43">74f84ae883d2b6143be7a7d0deaad346</portal_section>
+                        <sys_created_by>Brahmandlapally.Varun@ust.com</sys_created_by>
+                        <sys_created_on>2026-01-04 12:37:43</sys_created_on>
+                        <sys_id>7cf84ae883d2b6143be7a7d0deaad347</sys_id>
+                        <sys_mod_count>0</sys_mod_count>
+                        <sys_updated_by>Brahmandlapally.Varun@ust.com</sys_updated_by>
+                        <sys_updated_on>2026-01-04 12:37:43</sys_updated_on>
+                        <value>report_widget_description</value>
+                    </sys_portal_preferences>
+                    <sys_portal_preferences action="INSERT_OR_UPDATE">
+                        <name>title</name>
+                        <portal_section display_value="Created 2026-01-04 18:07:43">74f84ae883d2b6143be7a7d0deaad346</portal_section>
+                        <sys_created_by>Brahmandlapally.Varun@ust.com</sys_created_by>
+                        <sys_created_on>2026-01-04 12:37:43</sys_created_on>
+                        <sys_id>b4f84ae883d2b6143be7a7d0deaad348</sys_id>
+                        <sys_mod_count>0</sys_mod_count>
+                        <sys_updated_by>Brahmandlapally.Varun@ust.com</sys_updated_by>
+                        <sys_updated_on>2026-01-04 12:37:43</sys_updated_on>
+                        <value>BMI trend</value>
+                    </sys_portal_preferences>
+                    <sys_portal_preferences action="INSERT_OR_UPDATE">
+                        <name>renderer</name>
+                        <portal_section display_value="Created 2026-01-04 18:07:43">74f84ae883d2b6143be7a7d0deaad346</portal_section>
+                        <sys_created_by>Brahmandlapally.Varun@ust.com</sys_created_by>
+                        <sys_created_on>2026-01-04 12:37:43</sys_created_on>
+                        <sys_id>b8f84ae883d2b6143be7a7d0deaad347</sys_id>
+                        <sys_mod_count>0</sys_mod_count>
+                        <sys_updated_by>Brahmandlapally.Varun@ust.com</sys_updated_by>
+                        <sys_updated_on>2026-01-04 12:37:43</sys_updated_on>
+                        <value>com.glide.ui.portal.RenderReport</value>
+                    </sys_portal_preferences>
+                    <sys_portal_preferences action="INSERT_OR_UPDATE">
+                        <name>report_type</name>
+                        <portal_section display_value="Created 2026-01-04 18:07:43">74f84ae883d2b6143be7a7d0deaad346</portal_section>
+                        <sys_created_by>Brahmandlapally.Varun@ust.com</sys_created_by>
+                        <sys_created_on>2026-01-04 12:37:43</sys_created_on>
+                        <sys_id>f0f84ae883d2b6143be7a7d0deaad348</sys_id>
+                        <sys_mod_count>0</sys_mod_count>
+                        <sys_updated_by>Brahmandlapally.Varun@ust.com</sys_updated_by>
+                        <sys_updated_on>2026-01-04 12:37:43</sys_updated_on>
+                        <value>line</value>
+                    </sys_portal_preferences>
+                </related_items_node>
+            </sys_portal>
+            <sys_portal action="INSERT_OR_UPDATE">
+                <dropzone/>
+                <offset/>
+                <page display_value="Engagement Metrics - Backlog and Aging">45aa354f2bb57250d16df709f291bf1f</page>
+                <summary>Tickets Approaching SLA Breach - P3</summary>
+                <sys_created_by>Brahmandlapally.Varun@ust.com</sys_created_by>
+                <sys_created_on>2026-01-04 12:40:34</sys_created_on>
+                <sys_id>aa99ce2c83d2b6143be7a7d0deaad31b</sys_id>
+                <sys_mod_count>1</sys_mod_count>
+                <sys_updated_by>Brahmandlapally.Varun@ust.com</sys_updated_by>
+                <sys_updated_on>2026-01-04 12:40:34</sys_updated_on>
+                <related_items_node>
+                    <sys_portal_preferences action="INSERT_OR_UPDATE">
+                        <name>help_text_window</name>
+                        <portal_section display_value="Created 2026-01-04 18:10:34">aa99ce2c83d2b6143be7a7d0deaad31b</portal_section>
+                        <sys_created_by>Brahmandlapally.Varun@ust.com</sys_created_by>
+                        <sys_created_on>2026-01-04 12:40:34</sys_created_on>
+                        <sys_id>2699ce2c83d2b6143be7a7d0deaad31c</sys_id>
+                        <sys_mod_count>0</sys_mod_count>
+                        <sys_updated_by>Brahmandlapally.Varun@ust.com</sys_updated_by>
+                        <sys_updated_on>2026-01-04 12:40:34</sys_updated_on>
+                        <value>report_widget_description</value>
+                    </sys_portal_preferences>
+                    <sys_portal_preferences action="INSERT_OR_UPDATE">
+                        <name>sys_id</name>
+                        <portal_section display_value="Created 2026-01-04 18:10:34">aa99ce2c83d2b6143be7a7d0deaad31b</portal_section>
+                        <sys_created_by>Brahmandlapally.Varun@ust.com</sys_created_by>
+                        <sys_created_on>2026-01-04 12:40:34</sys_created_on>
+                        <sys_id>2e99ce2c83d2b6143be7a7d0deaad31b</sys_id>
+                        <sys_mod_count>0</sys_mod_count>
+                        <sys_updated_by>Brahmandlapally.Varun@ust.com</sys_updated_by>
+                        <sys_updated_on>2026-01-04 12:40:34</sys_updated_on>
+                        <value>3d88ce6883d2b6143be7a7d0deaad382</value>
+                    </sys_portal_preferences>
+                    <sys_portal_preferences action="INSERT_OR_UPDATE">
+                        <name>renderer</name>
+                        <portal_section display_value="Created 2026-01-04 18:10:34">aa99ce2c83d2b6143be7a7d0deaad31b</portal_section>
+                        <sys_created_by>Brahmandlapally.Varun@ust.com</sys_created_by>
+                        <sys_created_on>2026-01-04 12:40:34</sys_created_on>
+                        <sys_id>6299ce2c83d2b6143be7a7d0deaad31c</sys_id>
+                        <sys_mod_count>0</sys_mod_count>
+                        <sys_updated_by>Brahmandlapally.Varun@ust.com</sys_updated_by>
+                        <sys_updated_on>2026-01-04 12:40:34</sys_updated_on>
+                        <value>com.glide.ui.portal.RenderReport</value>
+                    </sys_portal_preferences>
+                    <sys_portal_preferences action="INSERT_OR_UPDATE">
+                        <name>title</name>
+                        <portal_section display_value="Created 2026-01-04 18:10:34">aa99ce2c83d2b6143be7a7d0deaad31b</portal_section>
+                        <sys_created_by>Brahmandlapally.Varun@ust.com</sys_created_by>
+                        <sys_created_on>2026-01-04 12:40:34</sys_created_on>
+                        <sys_id>6e99ce2c83d2b6143be7a7d0deaad31c</sys_id>
+                        <sys_mod_count>0</sys_mod_count>
+                        <sys_updated_by>Brahmandlapally.Varun@ust.com</sys_updated_by>
+                        <sys_updated_on>2026-01-04 12:40:34</sys_updated_on>
+                        <value>Tickets Approaching SLA Breach - P3</value>
+                    </sys_portal_preferences>
+                    <sys_portal_preferences action="INSERT_OR_UPDATE">
+                        <name>report_type</name>
+                        <portal_section display_value="Created 2026-01-04 18:10:34">aa99ce2c83d2b6143be7a7d0deaad31b</portal_section>
+                        <sys_created_by>Brahmandlapally.Varun@ust.com</sys_created_by>
+                        <sys_created_on>2026-01-04 12:40:34</sys_created_on>
+                        <sys_id>aa99ce2c83d2b6143be7a7d0deaad31c</sys_id>
+                        <sys_mod_count>0</sys_mod_count>
+                        <sys_updated_by>Brahmandlapally.Varun@ust.com</sys_updated_by>
+                        <sys_updated_on>2026-01-04 12:40:34</sys_updated_on>
+                        <value>bar</value>
+                    </sys_portal_preferences>
+                    <sys_portal_preferences action="INSERT_OR_UPDATE">
+                        <name>can_subscribe</name>
+                        <portal_section display_value="Created 2026-01-04 18:10:34">aa99ce2c83d2b6143be7a7d0deaad31b</portal_section>
+                        <sys_created_by>Brahmandlapally.Varun@ust.com</sys_created_by>
+                        <sys_created_on>2026-01-04 12:40:34</sys_created_on>
+                        <sys_id>e699ce2c83d2b6143be7a7d0deaad31c</sys_id>
+                        <sys_mod_count>0</sys_mod_count>
+                        <sys_updated_by>Brahmandlapally.Varun@ust.com</sys_updated_by>
+                        <sys_updated_on>2026-01-04 12:40:34</sys_updated_on>
+                        <value>true</value>
+                    </sys_portal_preferences>
+                </related_items_node>
+            </sys_portal>
+            <sys_portal action="INSERT_OR_UPDATE">
+                <dropzone/>
+                <offset/>
+                <page display_value="Engagement Metrics - Backlog and Aging">45aa354f2bb57250d16df709f291bf1f</page>
+                <summary>Count of Cancelled Ticket</summary>
+                <sys_created_by>Basina.Akash@ust.com</sys_created_by>
+                <sys_created_on>2025-12-18 09:33:09</sys_created_on>
+                <sys_id>afabb1472bf57250d16df709f291bf9b</sys_id>
+                <sys_mod_count>1</sys_mod_count>
+                <sys_updated_by>Basina.Akash@ust.com</sys_updated_by>
+                <sys_updated_on>2025-12-18 09:33:09</sys_updated_on>
+                <related_items_node>
+                    <sys_portal_preferences action="INSERT_OR_UPDATE">
+                        <name>sys_id</name>
+                        <portal_section display_value="Created 2025-12-18 15:03:09">afabb1472bf57250d16df709f291bf9b</portal_section>
+                        <sys_created_by>Basina.Akash@ust.com</sys_created_by>
+                        <sys_created_on>2025-12-18 09:33:09</sys_created_on>
+                        <sys_id>23abb1472bf57250d16df709f291bf9c</sys_id>
+                        <sys_mod_count>0</sys_mod_count>
+                        <sys_updated_by>Basina.Akash@ust.com</sys_updated_by>
+                        <sys_updated_on>2025-12-18 09:33:09</sys_updated_on>
+                        <value>6e896245837db2103be7a7d0deaad39b</value>
+                    </sys_portal_preferences>
+                    <sys_portal_preferences action="INSERT_OR_UPDATE">
+                        <name>report_type</name>
+                        <portal_section display_value="Created 2025-12-18 15:03:09">afabb1472bf57250d16df709f291bf9b</portal_section>
+                        <sys_created_by>Basina.Akash@ust.com</sys_created_by>
+                        <sys_created_on>2025-12-18 09:33:09</sys_created_on>
+                        <sys_id>27abb1472bf57250d16df709f291bf9d</sys_id>
+                        <sys_mod_count>0</sys_mod_count>
+                        <sys_updated_by>Basina.Akash@ust.com</sys_updated_by>
+                        <sys_updated_on>2025-12-18 09:33:09</sys_updated_on>
+                        <value>single_score</value>
+                    </sys_portal_preferences>
+                    <sys_portal_preferences action="INSERT_OR_UPDATE">
+                        <name>help_text_window</name>
+                        <portal_section display_value="Created 2025-12-18 15:03:09">afabb1472bf57250d16df709f291bf9b</portal_section>
+                        <sys_created_by>Basina.Akash@ust.com</sys_created_by>
+                        <sys_created_on>2025-12-18 09:33:09</sys_created_on>
+                        <sys_id>2babb1472bf57250d16df709f291bf9c</sys_id>
+                        <sys_mod_count>0</sys_mod_count>
+                        <sys_updated_by>Basina.Akash@ust.com</sys_updated_by>
+                        <sys_updated_on>2025-12-18 09:33:09</sys_updated_on>
+                        <value>report_widget_description</value>
+                    </sys_portal_preferences>
+                    <sys_portal_preferences action="INSERT_OR_UPDATE">
+                        <name>can_subscribe</name>
+                        <portal_section display_value="Created 2025-12-18 15:03:09">afabb1472bf57250d16df709f291bf9b</portal_section>
+                        <sys_created_by>Basina.Akash@ust.com</sys_created_by>
+                        <sys_created_on>2025-12-18 09:33:09</sys_created_on>
+                        <sys_id>63abb1472bf57250d16df709f291bf9d</sys_id>
+                        <sys_mod_count>0</sys_mod_count>
+                        <sys_updated_by>Basina.Akash@ust.com</sys_updated_by>
+                        <sys_updated_on>2025-12-18 09:33:09</sys_updated_on>
+                        <value>true</value>
+                    </sys_portal_preferences>
+                    <sys_portal_preferences action="INSERT_OR_UPDATE">
+                        <name>renderer</name>
+                        <portal_section display_value="Created 2025-12-18 15:03:09">afabb1472bf57250d16df709f291bf9b</portal_section>
+                        <sys_created_by>Basina.Akash@ust.com</sys_created_by>
+                        <sys_created_on>2025-12-18 09:33:09</sys_created_on>
+                        <sys_id>67abb1472bf57250d16df709f291bf9c</sys_id>
+                        <sys_mod_count>0</sys_mod_count>
+                        <sys_updated_by>Basina.Akash@ust.com</sys_updated_by>
+                        <sys_updated_on>2025-12-18 09:33:09</sys_updated_on>
+                        <value>com.glide.ui.portal.RenderReport</value>
+                    </sys_portal_preferences>
+                    <sys_portal_preferences action="INSERT_OR_UPDATE">
+                        <name>show_border</name>
+                        <portal_section display_value="Created 2025-12-18 15:03:09">afabb1472bf57250d16df709f291bf9b</portal_section>
+                        <sys_created_by>Basina.Akash@ust.com</sys_created_by>
+                        <sys_created_on>2025-12-18 09:34:32</sys_created_on>
+                        <sys_id>73fbf9072bf57250d16df709f291bf57</sys_id>
+                        <sys_mod_count>0</sys_mod_count>
+                        <sys_updated_by>Basina.Akash@ust.com</sys_updated_by>
+                        <sys_updated_on>2025-12-18 09:34:32</sys_updated_on>
+                        <value>true</value>
+                    </sys_portal_preferences>
+                    <sys_portal_preferences action="INSERT_OR_UPDATE">
+                        <name>real_time</name>
+                        <portal_section display_value="Created 2025-12-18 15:03:09">afabb1472bf57250d16df709f291bf9b</portal_section>
+                        <sys_created_by>Basina.Akash@ust.com</sys_created_by>
+                        <sys_created_on>2025-12-18 09:34:32</sys_created_on>
+                        <sys_id>73fbf9072bf57250d16df709f291bf58</sys_id>
+                        <sys_mod_count>0</sys_mod_count>
+                        <sys_updated_by>Basina.Akash@ust.com</sys_updated_by>
+                        <sys_updated_on>2025-12-18 09:34:32</sys_updated_on>
+                        <value>false</value>
+                    </sys_portal_preferences>
+                    <sys_portal_preferences action="INSERT_OR_UPDATE">
+                        <name>show_title</name>
+                        <portal_section display_value="Created 2025-12-18 15:03:09">afabb1472bf57250d16df709f291bf9b</portal_section>
+                        <sys_created_by>Basina.Akash@ust.com</sys_created_by>
+                        <sys_created_on>2025-12-18 09:34:32</sys_created_on>
+                        <sys_id>77fbf9072bf57250d16df709f291bf56</sys_id>
+                        <sys_mod_count>0</sys_mod_count>
+                        <sys_updated_by>Basina.Akash@ust.com</sys_updated_by>
+                        <sys_updated_on>2025-12-18 09:34:32</sys_updated_on>
+                        <value>true</value>
+                    </sys_portal_preferences>
+                    <sys_portal_preferences action="INSERT_OR_UPDATE">
+                        <name>publisher_widget</name>
+                        <portal_section display_value="Created 2025-12-18 15:03:09">afabb1472bf57250d16df709f291bf9b</portal_section>
+                        <sys_created_by>Basina.Akash@ust.com</sys_created_by>
+                        <sys_created_on>2025-12-18 09:34:32</sys_created_on>
+                        <sys_id>77fbf9072bf57250d16df709f291bf57</sys_id>
+                        <sys_mod_count>0</sys_mod_count>
+                        <sys_updated_by>Basina.Akash@ust.com</sys_updated_by>
+                        <sys_updated_on>2025-12-18 09:34:32</sys_updated_on>
+                        <value>false</value>
+                    </sys_portal_preferences>
+                    <sys_portal_preferences action="INSERT_OR_UPDATE">
+                        <name>title_color</name>
+                        <portal_section display_value="Created 2025-12-18 15:03:09">afabb1472bf57250d16df709f291bf9b</portal_section>
+                        <sys_created_by>Basina.Akash@ust.com</sys_created_by>
+                        <sys_created_on>2025-12-18 09:34:32</sys_created_on>
+                        <sys_id>77fbf9072bf57250d16df709f291bf58</sys_id>
+                        <sys_mod_count>0</sys_mod_count>
+                        <sys_updated_by>Basina.Akash@ust.com</sys_updated_by>
+                        <sys_updated_on>2025-12-18 09:34:32</sys_updated_on>
+                        <value>#e2e2e2</value>
+                    </sys_portal_preferences>
+                    <sys_portal_preferences action="INSERT_OR_UPDATE">
+                        <name>show_header</name>
+                        <portal_section display_value="Created 2025-12-18 15:03:09">afabb1472bf57250d16df709f291bf9b</portal_section>
+                        <sys_created_by>Basina.Akash@ust.com</sys_created_by>
+                        <sys_created_on>2025-12-18 09:34:32</sys_created_on>
+                        <sys_id>7bfbf9072bf57250d16df709f291bf56</sys_id>
+                        <sys_mod_count>0</sys_mod_count>
+                        <sys_updated_by>Basina.Akash@ust.com</sys_updated_by>
+                        <sys_updated_on>2025-12-18 09:34:32</sys_updated_on>
+                        <value>true</value>
+                    </sys_portal_preferences>
+                    <sys_portal_preferences action="INSERT_OR_UPDATE">
+                        <name>subscriber_widget</name>
+                        <portal_section display_value="Created 2025-12-18 15:03:09">afabb1472bf57250d16df709f291bf9b</portal_section>
+                        <sys_created_by>Basina.Akash@ust.com</sys_created_by>
+                        <sys_created_on>2025-12-18 09:34:32</sys_created_on>
+                        <sys_id>7bfbf9072bf57250d16df709f291bf57</sys_id>
+                        <sys_mod_count>0</sys_mod_count>
+                        <sys_updated_by>Basina.Akash@ust.com</sys_updated_by>
+                        <sys_updated_on>2025-12-18 09:34:32</sys_updated_on>
+                        <value>false</value>
+                    </sys_portal_preferences>
+                    <sys_portal_preferences action="INSERT_OR_UPDATE">
+                        <name>header_color</name>
+                        <portal_section display_value="Created 2025-12-18 15:03:09">afabb1472bf57250d16df709f291bf9b</portal_section>
+                        <sys_created_by>Basina.Akash@ust.com</sys_created_by>
+                        <sys_created_on>2025-12-18 09:34:32</sys_created_on>
+                        <sys_id>7bfbf9072bf57250d16df709f291bf58</sys_id>
+                        <sys_mod_count>0</sys_mod_count>
+                        <sys_updated_by>Basina.Akash@ust.com</sys_updated_by>
+                        <sys_updated_on>2025-12-18 09:34:32</sys_updated_on>
+                        <value>#193673</value>
+                    </sys_portal_preferences>
+                    <sys_portal_preferences action="INSERT_OR_UPDATE">
+                        <name>title_align</name>
+                        <portal_section display_value="Created 2025-12-18 15:03:09">afabb1472bf57250d16df709f291bf9b</portal_section>
+                        <sys_created_by>Basina.Akash@ust.com</sys_created_by>
+                        <sys_created_on>2025-12-18 09:34:32</sys_created_on>
+                        <sys_id>7ffbf9072bf57250d16df709f291bf56</sys_id>
+                        <sys_mod_count>0</sys_mod_count>
+                        <sys_updated_by>Basina.Akash@ust.com</sys_updated_by>
+                        <sys_updated_on>2025-12-18 09:34:32</sys_updated_on>
+                        <value>center</value>
+                    </sys_portal_preferences>
+                    <sys_portal_preferences action="INSERT_OR_UPDATE">
+                        <name>filter_indicator</name>
+                        <portal_section display_value="Created 2025-12-18 15:03:09">afabb1472bf57250d16df709f291bf9b</portal_section>
+                        <sys_created_by>Basina.Akash@ust.com</sys_created_by>
+                        <sys_created_on>2025-12-18 09:34:32</sys_created_on>
+                        <sys_id>7ffbf9072bf57250d16df709f291bf57</sys_id>
+                        <sys_mod_count>0</sys_mod_count>
+                        <sys_updated_by>Basina.Akash@ust.com</sys_updated_by>
+                        <sys_updated_on>2025-12-18 09:34:32</sys_updated_on>
+                        <value>false</value>
+                    </sys_portal_preferences>
+                    <sys_portal_preferences action="INSERT_OR_UPDATE">
+                        <name>can_real_time</name>
+                        <portal_section display_value="Created 2025-12-18 15:03:09">afabb1472bf57250d16df709f291bf9b</portal_section>
+                        <sys_created_by>Basina.Akash@ust.com</sys_created_by>
+                        <sys_created_on>2025-12-18 09:33:09</sys_created_on>
+                        <sys_id>afabb1472bf57250d16df709f291bf9c</sys_id>
+                        <sys_mod_count>0</sys_mod_count>
+                        <sys_updated_by>Basina.Akash@ust.com</sys_updated_by>
+                        <sys_updated_on>2025-12-18 09:33:09</sys_updated_on>
+                        <value>true</value>
+                    </sys_portal_preferences>
+                    <sys_portal_preferences action="INSERT_OR_UPDATE">
+                        <name>title</name>
+                        <portal_section display_value="Created 2025-12-18 15:03:09">afabb1472bf57250d16df709f291bf9b</portal_section>
+                        <sys_created_by>Basina.Akash@ust.com</sys_created_by>
+                        <sys_created_on>2025-12-18 09:33:09</sys_created_on>
+                        <sys_id>e7abb1472bf57250d16df709f291bf9d</sys_id>
+                        <sys_mod_count>0</sys_mod_count>
+                        <sys_updated_by>Basina.Akash@ust.com</sys_updated_by>
+                        <sys_updated_on>2025-12-18 09:33:09</sys_updated_on>
+                        <value>Count of Cancelled Ticket</value>
+                    </sys_portal_preferences>
+                    <sys_portal_preferences action="INSERT_OR_UPDATE">
+                        <name>is_realtime_supported</name>
+                        <portal_section display_value="Created 2025-12-18 15:03:09">afabb1472bf57250d16df709f291bf9b</portal_section>
+                        <sys_created_by>Basina.Akash@ust.com</sys_created_by>
+                        <sys_created_on>2025-12-18 09:33:09</sys_created_on>
+                        <sys_id>ebabb1472bf57250d16df709f291bf9c</sys_id>
+                        <sys_mod_count>0</sys_mod_count>
+                        <sys_updated_by>Basina.Akash@ust.com</sys_updated_by>
+                        <sys_updated_on>2025-12-18 09:33:09</sys_updated_on>
+                        <value>true</value>
+                    </sys_portal_preferences>
+                </related_items_node>
+            </sys_portal>
+            <sys_portal action="INSERT_OR_UPDATE">
+                <dropzone/>
+                <offset/>
+                <page display_value="Engagement Metrics - Backlog and Aging">45aa354f2bb57250d16df709f291bf1f</page>
+                <summary>Ticket Age by Priority</summary>
+                <sys_created_by>Basina.Akash@ust.com</sys_created_by>
+                <sys_created_on>2025-12-19 09:05:58</sys_created_on>
+                <sys_id>b20ff6572bfdf250d16df709f291bf1f</sys_id>
+                <sys_mod_count>2</sys_mod_count>
+                <sys_updated_by>Basina.Akash@ust.com</sys_updated_by>
+                <sys_updated_on>2025-12-19 09:08:40</sys_updated_on>
+                <related_items_node>
+                    <sys_portal_preferences action="INSERT_OR_UPDATE">
+                        <name>sys_id</name>
+                        <portal_section display_value="Created 2025-12-19 14:35:58">b20ff6572bfdf250d16df709f291bf1f</portal_section>
+                        <sys_created_by>Basina.Akash@ust.com</sys_created_by>
+                        <sys_created_on>2025-12-19 09:05:58</sys_created_on>
+                        <sys_id>3a0ff6572bfdf250d16df709f291bf1f</sys_id>
+                        <sys_mod_count>1</sys_mod_count>
+                        <sys_updated_by>Basina.Akash@ust.com</sys_updated_by>
+                        <sys_updated_on>2025-12-19 09:08:40</sys_updated_on>
+                        <value>2eaf7a1b2bfdf250d16df709f291bf4b</value>
+                    </sys_portal_preferences>
+                    <sys_portal_preferences action="INSERT_OR_UPDATE">
+                        <name>title</name>
+                        <portal_section display_value="Created 2025-12-19 14:35:58">b20ff6572bfdf250d16df709f291bf1f</portal_section>
+                        <sys_created_by>Basina.Akash@ust.com</sys_created_by>
+                        <sys_created_on>2025-12-19 09:05:58</sys_created_on>
+                        <sys_id>3a0ff6572bfdf250d16df709f291bf20</sys_id>
+                        <sys_mod_count>1</sys_mod_count>
+                        <sys_updated_by>Basina.Akash@ust.com</sys_updated_by>
+                        <sys_updated_on>2025-12-19 09:08:40</sys_updated_on>
+                        <value>Ticket Age by Priority</value>
+                    </sys_portal_preferences>
+                    <sys_portal_preferences action="INSERT_OR_UPDATE">
+                        <name>can_subscribe</name>
+                        <portal_section display_value="Created 2025-12-19 14:35:58">b20ff6572bfdf250d16df709f291bf1f</portal_section>
+                        <sys_created_by>Basina.Akash@ust.com</sys_created_by>
+                        <sys_created_on>2025-12-19 09:05:58</sys_created_on>
+                        <sys_id>760ff6572bfdf250d16df709f291bf20</sys_id>
+                        <sys_mod_count>0</sys_mod_count>
+                        <sys_updated_by>Basina.Akash@ust.com</sys_updated_by>
+                        <sys_updated_on>2025-12-19 09:05:58</sys_updated_on>
+                        <value>true</value>
+                    </sys_portal_preferences>
+                    <sys_portal_preferences action="INSERT_OR_UPDATE">
+                        <name>show_title</name>
+                        <portal_section display_value="Created 2025-12-19 14:35:58">b20ff6572bfdf250d16df709f291bf1f</portal_section>
+                        <sys_created_by>Basina.Akash@ust.com</sys_created_by>
+                        <sys_created_on>2025-12-19 09:09:12</sys_created_on>
+                        <sys_id>9acf3e1b2bfdf250d16df709f291bf55</sys_id>
+                        <sys_mod_count>0</sys_mod_count>
+                        <sys_updated_by>Basina.Akash@ust.com</sys_updated_by>
+                        <sys_updated_on>2025-12-19 09:09:12</sys_updated_on>
+                        <value>true</value>
+                    </sys_portal_preferences>
+                    <sys_portal_preferences action="INSERT_OR_UPDATE">
+                        <name>help_text_window</name>
+                        <portal_section display_value="Created 2025-12-19 14:35:58">b20ff6572bfdf250d16df709f291bf1f</portal_section>
+                        <sys_created_by>Basina.Akash@ust.com</sys_created_by>
+                        <sys_created_on>2025-12-19 09:05:58</sys_created_on>
+                        <sys_id>b20ff6572bfdf250d16df709f291bf20</sys_id>
+                        <sys_mod_count>0</sys_mod_count>
+                        <sys_updated_by>Basina.Akash@ust.com</sys_updated_by>
+                        <sys_updated_on>2025-12-19 09:05:58</sys_updated_on>
+                        <value>report_widget_description</value>
+                    </sys_portal_preferences>
+                    <sys_portal_preferences action="INSERT_OR_UPDATE">
+                        <name>show_header</name>
+                        <portal_section display_value="Created 2025-12-19 14:35:58">b20ff6572bfdf250d16df709f291bf1f</portal_section>
+                        <sys_created_by>Basina.Akash@ust.com</sys_created_by>
+                        <sys_created_on>2025-12-19 09:09:12</sys_created_on>
+                        <sys_id>d2cf3e1b2bfdf250d16df709f291bf56</sys_id>
+                        <sys_mod_count>0</sys_mod_count>
+                        <sys_updated_by>Basina.Akash@ust.com</sys_updated_by>
+                        <sys_updated_on>2025-12-19 09:09:12</sys_updated_on>
+                        <value>true</value>
+                    </sys_portal_preferences>
+                    <sys_portal_preferences action="INSERT_OR_UPDATE">
+                        <name>subscriber_widget</name>
+                        <portal_section display_value="Created 2025-12-19 14:35:58">b20ff6572bfdf250d16df709f291bf1f</portal_section>
+                        <sys_created_by>Basina.Akash@ust.com</sys_created_by>
+                        <sys_created_on>2025-12-19 09:09:12</sys_created_on>
+                        <sys_id>d2cf3e1b2bfdf250d16df709f291bf57</sys_id>
+                        <sys_mod_count>0</sys_mod_count>
+                        <sys_updated_by>Basina.Akash@ust.com</sys_updated_by>
+                        <sys_updated_on>2025-12-19 09:09:12</sys_updated_on>
+                        <value>false</value>
+                    </sys_portal_preferences>
+                    <sys_portal_preferences action="INSERT_OR_UPDATE">
+                        <name>header_color</name>
+                        <portal_section display_value="Created 2025-12-19 14:35:58">b20ff6572bfdf250d16df709f291bf1f</portal_section>
+                        <sys_created_by>Basina.Akash@ust.com</sys_created_by>
+                        <sys_created_on>2025-12-19 09:09:12</sys_created_on>
+                        <sys_id>d2cf3e1b2bfdf250d16df709f291bf58</sys_id>
+                        <sys_mod_count>0</sys_mod_count>
+                        <sys_updated_by>Basina.Akash@ust.com</sys_updated_by>
+                        <sys_updated_on>2025-12-19 09:09:12</sys_updated_on>
+                        <value>#183673</value>
+                    </sys_portal_preferences>
+                    <sys_portal_preferences action="INSERT_OR_UPDATE">
+                        <name>title_align</name>
+                        <portal_section display_value="Created 2025-12-19 14:35:58">b20ff6572bfdf250d16df709f291bf1f</portal_section>
+                        <sys_created_by>Basina.Akash@ust.com</sys_created_by>
+                        <sys_created_on>2025-12-19 09:09:12</sys_created_on>
+                        <sys_id>d6cf3e1b2bfdf250d16df709f291bf56</sys_id>
+                        <sys_mod_count>0</sys_mod_count>
+                        <sys_updated_by>Basina.Akash@ust.com</sys_updated_by>
+                        <sys_updated_on>2025-12-19 09:09:12</sys_updated_on>
+                        <value>center</value>
+                    </sys_portal_preferences>
+                    <sys_portal_preferences action="INSERT_OR_UPDATE">
+                        <name>filter_indicator</name>
+                        <portal_section display_value="Created 2025-12-19 14:35:58">b20ff6572bfdf250d16df709f291bf1f</portal_section>
+                        <sys_created_by>Basina.Akash@ust.com</sys_created_by>
+                        <sys_created_on>2025-12-19 09:09:12</sys_created_on>
+                        <sys_id>d6cf3e1b2bfdf250d16df709f291bf57</sys_id>
+                        <sys_mod_count>0</sys_mod_count>
+                        <sys_updated_by>Basina.Akash@ust.com</sys_updated_by>
+                        <sys_updated_on>2025-12-19 09:09:12</sys_updated_on>
+                        <value>false</value>
+                    </sys_portal_preferences>
+                    <sys_portal_preferences action="INSERT_OR_UPDATE">
+                        <name>show_border</name>
+                        <portal_section display_value="Created 2025-12-19 14:35:58">b20ff6572bfdf250d16df709f291bf1f</portal_section>
+                        <sys_created_by>Basina.Akash@ust.com</sys_created_by>
+                        <sys_created_on>2025-12-19 09:09:12</sys_created_on>
+                        <sys_id>dacf3e1b2bfdf250d16df709f291bf56</sys_id>
+                        <sys_mod_count>0</sys_mod_count>
+                        <sys_updated_by>Basina.Akash@ust.com</sys_updated_by>
+                        <sys_updated_on>2025-12-19 09:09:12</sys_updated_on>
+                        <value>true</value>
+                    </sys_portal_preferences>
+                    <sys_portal_preferences action="INSERT_OR_UPDATE">
+                        <name>real_time</name>
+                        <portal_section display_value="Created 2025-12-19 14:35:58">b20ff6572bfdf250d16df709f291bf1f</portal_section>
+                        <sys_created_by>Basina.Akash@ust.com</sys_created_by>
+                        <sys_created_on>2025-12-19 09:09:12</sys_created_on>
+                        <sys_id>dacf3e1b2bfdf250d16df709f291bf57</sys_id>
+                        <sys_mod_count>0</sys_mod_count>
+                        <sys_updated_by>Basina.Akash@ust.com</sys_updated_by>
+                        <sys_updated_on>2025-12-19 09:09:12</sys_updated_on>
+                        <value>false</value>
+                    </sys_portal_preferences>
+                    <sys_portal_preferences action="INSERT_OR_UPDATE">
+                        <name>publisher_widget</name>
+                        <portal_section display_value="Created 2025-12-19 14:35:58">b20ff6572bfdf250d16df709f291bf1f</portal_section>
+                        <sys_created_by>Basina.Akash@ust.com</sys_created_by>
+                        <sys_created_on>2025-12-19 09:09:12</sys_created_on>
+                        <sys_id>decf3e1b2bfdf250d16df709f291bf56</sys_id>
+                        <sys_mod_count>0</sys_mod_count>
+                        <sys_updated_by>Basina.Akash@ust.com</sys_updated_by>
+                        <sys_updated_on>2025-12-19 09:09:12</sys_updated_on>
+                        <value>false</value>
+                    </sys_portal_preferences>
+                    <sys_portal_preferences action="INSERT_OR_UPDATE">
+                        <name>title_color</name>
+                        <portal_section display_value="Created 2025-12-19 14:35:58">b20ff6572bfdf250d16df709f291bf1f</portal_section>
+                        <sys_created_by>Basina.Akash@ust.com</sys_created_by>
+                        <sys_created_on>2025-12-19 09:09:12</sys_created_on>
+                        <sys_id>decf3e1b2bfdf250d16df709f291bf57</sys_id>
+                        <sys_mod_count>0</sys_mod_count>
+                        <sys_updated_by>Basina.Akash@ust.com</sys_updated_by>
+                        <sys_updated_on>2025-12-19 09:09:12</sys_updated_on>
+                        <value>#e2e2e2</value>
+                    </sys_portal_preferences>
+                    <sys_portal_preferences action="INSERT_OR_UPDATE">
+                        <name>renderer</name>
+                        <portal_section display_value="Created 2025-12-19 14:35:58">b20ff6572bfdf250d16df709f291bf1f</portal_section>
+                        <sys_created_by>Basina.Akash@ust.com</sys_created_by>
+                        <sys_created_on>2025-12-19 09:05:58</sys_created_on>
+                        <sys_id>fe0ff6572bfdf250d16df709f291bf1f</sys_id>
+                        <sys_mod_count>0</sys_mod_count>
+                        <sys_updated_by>Basina.Akash@ust.com</sys_updated_by>
+                        <sys_updated_on>2025-12-19 09:05:58</sys_updated_on>
+                        <value>com.glide.ui.portal.RenderReport</value>
+                    </sys_portal_preferences>
+                </related_items_node>
+            </sys_portal>
+        </related_items_node>
+    </sys_portal_page>
+    <sys_claim action="INSERT_OR_UPDATE">
+        <claim_owner_scope display_value="SDM QBR Dashboard">5eb169b683367a143be7a7d0deaad300</claim_owner_scope>
+        <claim_timestamp>19c2c733cd40000001</claim_timestamp>
+        <metadata_update_name>sys_portal_page_45aa354f2bb57250d16df709f291bf1f</metadata_update_name>
+        <previous_claim_app_version>1.0.0</previous_claim_app_version>
+        <previous_claim_name>SDM QBR Dashboard</previous_claim_name>
+        <previous_claim_scope>5eb169b683367a143be7a7d0deaad300</previous_claim_scope>
+        <sys_created_by>Brahmandlapally.Varun@ust.com</sys_created_by>
+        <sys_created_on>2026-02-05 06:17:55</sys_created_on>
+        <sys_id>dde4ad3e83367a143be7a7d0deaad337</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_updated_by>Brahmandlapally.Varun@ust.com</sys_updated_by>
+        <sys_updated_on>2026-02-05 06:17:55</sys_updated_on>
+    </sys_claim>
+</record_update>

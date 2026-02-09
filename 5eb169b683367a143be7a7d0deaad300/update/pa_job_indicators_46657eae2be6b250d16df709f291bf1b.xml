@@ -1,0 +1,39 @@
+<?xml version="1.0" encoding="UTF-8"?><record_update sys_domain="global" table="pa_job_indicators">
+    <pa_job_indicators action="INSERT_OR_UPDATE">
+        <active>true</active>
+        <collect>1</collect>
+        <collect_indicator>true</collect_indicator>
+        <display>Daily task sla records collector - sla met P1 incidents - m</display>
+        <indicator display_value="sla met P1 incidents - m">76d4fa222be6b250d16df709f291bf06</indicator>
+        <job display_value="Daily task sla records collector">90070d9e83667e103be7a7d0deaad3e3</job>
+        <sys_class_name>pa_job_indicators</sys_class_name>
+        <sys_created_by>Brahmandlapally.Varun@ust.com</sys_created_by>
+        <sys_created_on>2026-01-23 07:15:30</sys_created_on>
+        <sys_domain>global</sys_domain>
+        <sys_domain_path>/</sys_domain_path>
+        <sys_id>46657eae2be6b250d16df709f291bf1b</sys_id>
+        <sys_mod_count>1</sys_mod_count>
+        <sys_name>sla met P1 incidents - m.Daily task sla records collector</sys_name>
+        <sys_overrides/>
+        <sys_package display_value="Global" source="global">global</sys_package>
+        <sys_policy/>
+        <sys_scope display_value="SDM QBR Dashboard">5eb169b683367a143be7a7d0deaad300</sys_scope>
+        <sys_update_name>pa_job_indicators_46657eae2be6b250d16df709f291bf1b</sys_update_name>
+        <sys_updated_by>Brahmandlapally.Varun@ust.com</sys_updated_by>
+        <sys_updated_on>2026-02-05 06:09:00</sys_updated_on>
+    </pa_job_indicators>
+    <sys_claim action="INSERT_OR_UPDATE">
+        <claim_owner_scope display_value="SDM QBR Dashboard">5eb169b683367a143be7a7d0deaad300</claim_owner_scope>
+        <claim_timestamp>19c2c6b13ac0000001</claim_timestamp>
+        <metadata_update_name>pa_job_indicators_46657eae2be6b250d16df709f291bf1b</metadata_update_name>
+        <previous_claim_app_version>1.0.0</previous_claim_app_version>
+        <previous_claim_name>SDM QBR Dashboard</previous_claim_name>
+        <previous_claim_scope>5eb169b683367a143be7a7d0deaad300</previous_claim_scope>
+        <sys_created_by>Brahmandlapally.Varun@ust.com</sys_created_by>
+        <sys_created_on>2026-02-05 06:09:00</sys_created_on>
+        <sys_id>72d229ba83367a143be7a7d0deaad3f9</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_updated_by>Brahmandlapally.Varun@ust.com</sys_updated_by>
+        <sys_updated_on>2026-02-05 06:09:00</sys_updated_on>
+    </sys_claim>
+</record_update>

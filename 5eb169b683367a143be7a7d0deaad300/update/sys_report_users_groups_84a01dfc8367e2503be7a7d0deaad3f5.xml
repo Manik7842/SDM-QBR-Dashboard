@@ -1,0 +1,33 @@
+<?xml version="1.0" encoding="UTF-8"?><record_update table="sys_report_users_groups">
+    <sys_report_users_groups action="INSERT_OR_UPDATE">
+        <group_id/>
+        <report_id display_value="Unassigned Requests">bbbf1704ebdeaa104d66f624dad0cde2</report_id>
+        <sys_class_name>sys_report_users_groups</sys_class_name>
+        <sys_created_by>Mosam.ManikSwamy@ust.com</sys_created_by>
+        <sys_created_on>2025-08-21 10:17:26</sys_created_on>
+        <sys_id>84a01dfc8367e2503be7a7d0deaad3f5</sys_id>
+        <sys_mod_count>1</sys_mod_count>
+        <sys_name>bbbf1704ebdeaa104d66f624dad0cde2</sys_name>
+        <sys_package display_value="Global" source="global">global</sys_package>
+        <sys_policy/>
+        <sys_scope display_value="SDM QBR Dashboard">5eb169b683367a143be7a7d0deaad300</sys_scope>
+        <sys_update_name>sys_report_users_groups_84a01dfc8367e2503be7a7d0deaad3f5</sys_update_name>
+        <sys_updated_by>Brahmandlapally.Varun@ust.com</sys_updated_by>
+        <sys_updated_on>2026-02-05 06:16:54</sys_updated_on>
+        <user_id display_value="Sreejith PC">a7a1d83883afa2503be7a7d0deaad3da</user_id>
+    </sys_report_users_groups>
+    <sys_claim action="INSERT_OR_UPDATE">
+        <claim_owner_scope display_value="SDM QBR Dashboard">5eb169b683367a143be7a7d0deaad300</claim_owner_scope>
+        <claim_timestamp>19c2c724f1f0000001</claim_timestamp>
+        <metadata_update_name>sys_report_users_groups_84a01dfc8367e2503be7a7d0deaad3f5</metadata_update_name>
+        <previous_claim_app_version>1.0.0</previous_claim_app_version>
+        <previous_claim_name>SDM QBR Dashboard</previous_claim_name>
+        <previous_claim_scope>5eb169b683367a143be7a7d0deaad300</previous_claim_scope>
+        <sys_created_by>Brahmandlapally.Varun@ust.com</sys_created_by>
+        <sys_created_on>2026-02-05 06:16:54</sys_created_on>
+        <sys_id>e2a4a13283767a143be7a7d0deaad323</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_updated_by>Brahmandlapally.Varun@ust.com</sys_updated_by>
+        <sys_updated_on>2026-02-05 06:16:54</sys_updated_on>
+    </sys_claim>
+</record_update>
